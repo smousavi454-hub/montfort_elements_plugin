@@ -117,3 +117,15 @@ final class Montfort_Elements {
 }
 
 Montfort_Elements::instance();
+
+/**
+ * Industrial website module.
+ *
+ * Custom post types, page templates, forms and the site design system live in
+ * /site. It is independent of Elementor and renders the public website.
+ */
+if ( ! defined( 'MONTFORT_SITE_PATH' ) ) {
+	define( 'MONTFORT_SITE_PATH', __DIR__ . '/site/' );
+	define( 'MONTFORT_SITE_URL', plugin_dir_url( __FILE__ ) . 'site/' );
+	require_once MONTFORT_SITE_PATH . 'bootstrap.php';
+}
