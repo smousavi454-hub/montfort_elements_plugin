@@ -63,7 +63,7 @@ final class Montfort_Forms {
 		$back  = $this->referer();
 
 		if ( ! wp_verify_nonce( $nonce, 'mt_contact' ) ) {
-			$this->fail( array( 'form' => 'Your session expired. Please submit the form again.' ), $back );
+			$this->fail( array( 'form' => 'نشست شما منقضی شده است. لطفاً فرم را دوباره ارسال کنید.' ), $back );
 		}
 
 		// Honeypot: real visitors never fill this field.
@@ -73,30 +73,30 @@ final class Montfort_Forms {
 		}
 
 		if ( ! $this->throttle_ok() ) {
-			$this->fail( array( 'form' => 'Too many messages from this connection. Please try again in a few minutes.' ), $back );
+			$this->fail( array( 'form' => 'تعداد پیام‌های ارسالی از این اتصال زیاد است. لطفاً چند دقیقه دیگر دوباره تلاش کنید.' ), $back );
 		}
 
 		$values = $this->submitted_values();
 
 		$errors = array();
-		if ( strlen( $values['name'] ) < 2 ) {
-			$errors['name'] = 'Please enter your name.';
+		if ( mb_strlen( $values['name'] ) < 2 ) {
+			$errors['name'] = 'لطفاً نام خود را وارد کنید.';
 		}
 		if ( ! is_email( $values['email'] ) ) {
-			$errors['email'] = 'Please enter a valid email address.';
+			$errors['email'] = 'لطفاً یک ایمیل معتبر وارد کنید.';
 		}
-		if ( strlen( $values['message'] ) < 20 ) {
-			$errors['message'] = 'Please describe your request in at least 20 characters.';
+		if ( mb_strlen( $values['message'] ) < 20 ) {
+			$errors['message'] = 'لطفاً درخواست خود را در حداقل ۲۰ نویسه توضیح دهید.';
 		}
 		if ( empty( $_POST['consent'] ) ) {
-			$errors['consent'] = 'Please accept the privacy notice to continue.';
+			$errors['consent'] = 'برای ادامه، پذیرش اطلاعیه حریم خصوصی لازم است.';
 		}
 
 		if ( $errors ) {
 			$this->fail( $errors, $back, $values );
 		}
 
-		$subject = $values['subject'] ? $values['subject'] : 'Website inquiry';
+		$subject = $values['subject'] ? $values['subject'] : 'درخواست از وب‌سایت';
 
 		$post_id = wp_insert_post(
 			array(
@@ -109,7 +109,7 @@ final class Montfort_Forms {
 		);
 
 		if ( is_wp_error( $post_id ) ) {
-			$this->fail( array( 'form' => 'The message could not be saved. Please email us directly.' ), $back, $values );
+			$this->fail( array( 'form' => 'پیام ذخیره نشد. لطفاً مستقیماً برای ما ایمیل بفرستید.' ), $back, $values );
 		}
 
 		foreach ( array( 'name', 'company', 'email', 'phone', 'subject', 'type' ) as $key ) {
@@ -121,9 +121,9 @@ final class Montfort_Forms {
 		if ( $admin ) {
 			wp_mail(
 				$admin,
-				sprintf( '[%s] New inquiry: %s', mt_config( 'brand.name', 'Website' ), $subject ),
+				sprintf( '[%s] درخواست جدید: %s', mt_config( 'brand.name', 'Website' ), $subject ),
 				sprintf(
-					"From: %s <%s>\nCompany: %s\nPhone: %s\nType: %s\n\n%s",
+					"فرستنده: %s <%s>\nشرکت: %s\nتلفن: %s\nنوع: %s\n\n%s",
 					$values['name'],
 					$values['email'],
 					$values['company'],

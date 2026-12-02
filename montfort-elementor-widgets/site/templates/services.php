@@ -8,8 +8,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 Montfort_Site::set_meta(
-	'Services — engineering, manufacturing, installation and service',
-	'Full lifecycle services for rotating equipment: design, manufacturing, installation, maintenance, inspection, consulting and automation.',
+	'خدمات — مهندسی، ساخت، نصب و سرویس',
+	'خدمات چرخه کامل برای ماشین‌آلات دوار: طراحی، ساخت، نصب، نگهداری، بازرسی، مشاوره و اتوماسیون.',
 	mt_img_url( 'turbine-hall' )
 );
 
@@ -23,30 +23,30 @@ mt_partial(
 	'page-hero',
 	array(
 		'args' => array(
-			'eyebrow' => 'Lifecycle services',
-			'title'   => 'From the heat balance to the last spare part.',
-			'lead'    => 'Seven services that cover the whole life of a machine. They can be bought as one contract or as a single intervention.',
+			'eyebrow' => 'خدمات چرخه عمر',
+			'title'   => 'از موازنه حرارتی تا آخرین قطعه یدکی.',
+			'lead'    => 'هفت خدمت که تمام عمر یک ماشین را پوشش می‌دهد. می‌توان آن‌ها را به‌صورت یک قرارداد یا یک مداخله واحد خرید.',
 			'image'   => 'turbine-hall',
-			'crumb'   => 'Services',
+			'crumb'   => 'خدمات',
 			'meta'    => array(
-				'Scope'        => 'Design → service',
-				'Field service' => '24 h mobilisation',
-				'Agreements'   => '1 – 10 years',
+				'دامنه'        => 'طراحی تا سرویس',
+				'خدمات میدانی' => 'اعزام در ۲۴ ساعت',
+				'قراردادها'    => '۱ تا ۱۰ سال',
 			),
 		),
 	)
 );
 ?>
 
-<section class="mt-section" data-section="Services">
+<section class="mt-section" data-section="خدمات">
 	<div class="mt-shell">
 		<?php
 		mt_section_head(
 			array(
 				'index' => '01',
-				'label' => 'What we do',
-				'title' => 'One organisation, seven connected services.',
-				'lead'  => 'Each service is staffed by engineers who also work on the other six, so a service intervention can feed straight back into design.',
+				'label' => 'آنچه انجام می‌دهیم',
+				'title' => 'یک سازمان، هفت خدمت به‌هم‌پیوسته.',
+				'lead'  => 'هر خدمت را مهندسانی ارائه می‌دهند که روی شش خدمت دیگر هم کار می‌کنند؛ بنابراین یک مداخله سرویس می‌تواند مستقیماً به طراحی بازخورد بدهد.',
 			)
 		);
 		?>
@@ -78,7 +78,7 @@ mt_partial(
 									<?php endforeach; ?>
 								</ul>
 							<?php endif; ?>
-							<a class="mt-link" href="<?php echo esc_url( mt_page_url( 'contact' ) ); ?>?service=<?php echo esc_attr( $mt_service->post_name ); ?>">Discuss this service<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
+							<a class="mt-link" href="<?php echo esc_url( mt_page_url( 'contact' ) ); ?>?service=<?php echo esc_attr( $mt_service->post_name ); ?>">گفتگو درباره این خدمت<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
 						</div>
 						<figure class="mt-service__media">
 							<?php echo mt_img( $mt_image ? $mt_image : 'turbine-hall', $mt_service->post_title, array( 'sizes' => '(max-width: 900px) 100vw, 40vw' ) ); // phpcs:ignore ?>
@@ -93,26 +93,26 @@ mt_partial(
 	</div>
 </section>
 
-<section class="mt-section mt-section--alt" data-section="Service agreements">
+<section class="mt-section mt-section--alt" data-section="قراردادهای خدمات">
 	<div class="mt-shell mt-split">
 		<div class="mt-split__text">
-			<p class="mt-eyebrow">Long-term agreements</p>
-			<h2 class="mt-title">Planned maintenance is cheaper than unplanned stops.</h2>
-			<p class="mt-body">A service agreement fixes the response time, the spare parts reserve and the inspection interval before anything fails. Outages are planned around your production calendar, not ours.</p>
-			<a class="mt-link" href="<?php echo esc_url( mt_page_url( 'contact' ) ); ?>">Discuss an agreement<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
+			<p class="mt-eyebrow">قراردادهای بلندمدت</p>
+			<h2 class="mt-title">نگهداری برنامه‌ریزی‌شده ارزان‌تر از توقف برنامه‌ریزی‌نشده است.</h2>
+			<p class="mt-body">قرارداد خدمات، زمان پاسخ، ذخیره قطعات یدکی و بازه بازرسی را پیش از هر خرابی تثبیت می‌کند. توقف‌ها حول تقویم تولید شما برنامه‌ریزی می‌شوند، نه تقویم ما.</p>
+			<a class="mt-link" href="<?php echo esc_url( mt_page_url( 'contact' ) ); ?>">گفتگو درباره قرارداد<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
 		</div>
 		<div class="mt-split__aside">
 			<dl class="mt-kv">
-				<div><dt class="mt-mono">Response</dt><dd>24 h emergency mobilisation</dd></div>
-				<div><dt class="mt-mono">Spares</dt><dd>Reserved stock per machine</dd></div>
-				<div><dt class="mt-mono">Monitoring</dt><dd>Included from year one</dd></div>
-				<div><dt class="mt-mono">Reporting</dt><dd>Quarterly engineering review</dd></div>
+				<div><dt class="mt-mono">پاسخ</dt><dd>اعزام اضطراری در ۲۴ ساعت</dd></div>
+				<div><dt class="mt-mono">قطعات یدکی</dt><dd>موجودی رزرو برای هر ماشین</dd></div>
+				<div><dt class="mt-mono">پایش</dt><dd>از سال اول در دامنه خدمات</dd></div>
+				<div><dt class="mt-mono">گزارش‌دهی</dt><dd>بازبینی مهندسی فصلی</dd></div>
 			</dl>
 		</div>
 	</div>
 </section>
 
-<?php mt_partial( 'cta', array( 'args' => array( 'title' => 'Scope a service package for your fleet.', 'text' => 'Send the machine list and duty profile; we will return an inspection plan and a service schedule.', 'label' => 'Contact service team' ) ) ); ?>
+<?php mt_partial( 'cta', array( 'args' => array( 'title' => 'بسته خدمات ناوگان خود را تعریف کنید.', 'text' => 'فهرست ماشین‌ها و پروفیل کارکرد را بفرستید تا برنامه بازرسی و جدول سرویس ارائه کنیم.', 'label' => 'تماس با تیم خدمات' ) ) ); ?>
 
 <?php
 $mt_body = ob_get_clean();

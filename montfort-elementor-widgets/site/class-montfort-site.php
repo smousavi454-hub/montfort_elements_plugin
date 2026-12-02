@@ -134,7 +134,7 @@ final class Montfort_Site {
 			return;
 		}
 
-		$keep = array( 'mt-fonts', 'mt-site', 'admin-bar' );
+		$keep = array( 'mt-fonts', 'mt-site', 'mt-datasheet', 'admin-bar' );
 		foreach ( (array) wp_styles()->queue as $handle ) {
 			if ( ! in_array( $handle, $keep, true ) ) {
 				wp_dequeue_style( $handle );
@@ -143,13 +143,18 @@ final class Montfort_Site {
 
 		wp_enqueue_style(
 			'mt-fonts',
-			'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap',
+			'https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap',
 			array(),
 			null
 		);
 
 		$css = MONTFORT_SITE_PATH . 'assets/css/site.css';
 		wp_enqueue_style( 'mt-site', MONTFORT_SITE_URL . 'assets/css/site.css', array( 'mt-fonts' ), is_readable( $css ) ? filemtime( $css ) : '1.0.0' );
+
+		if ( is_singular( 'mt_product' ) && isset( $_GET['datasheet'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification
+			$sheet = MONTFORT_SITE_PATH . 'assets/css/datasheet.css';
+			wp_enqueue_style( 'mt-datasheet', MONTFORT_SITE_URL . 'assets/css/datasheet.css', array( 'mt-site' ), is_readable( $sheet ) ? filemtime( $sheet ) : '1.0.0' );
+		}
 
 		$js = MONTFORT_SITE_PATH . 'assets/js/site.js';
 		wp_enqueue_script( 'mt-site', MONTFORT_SITE_URL . 'assets/js/site.js', array(), is_readable( $js ) ? filemtime( $js ) : '1.0.0', true );
@@ -220,7 +225,7 @@ final class Montfort_Site {
 				'streetAddress'   => mt_config( 'contact.address' ),
 				'addressCountry'  => mt_config( 'contact.country' ),
 			),
-			'description' => 'Engineering and manufacturing of gas and steam turbines, compressors, pumps and power generation equipment for energy and heavy industry.',
+			'description' => 'مهندسی و ساخت توربین‌های گازی و بخار، کمپرسورها، پمپ‌ها و تجهیزات تولید برق برای صنعت انرژی و صنایع سنگین.',
 		);
 
 		echo '<script type="application/ld+json">' . wp_json_encode( $data ) . '</script>' . "\n";
@@ -230,10 +235,25 @@ final class Montfort_Site {
 	 * Datasheet download
 	 * ------------------------------------------------------------------- */
 
+	/**
+	 * `?datasheet=1` renders the product page as a print-ready datasheet: the
+	 * browser print dialog opens once the page has loaded, so the visitor can
+	 * save the sheet as a PDF with the Persian text intact.
+	 */
 	public function maybe_datasheet() {
 		if ( ! is_singular( 'mt_product' ) || ! isset( $_GET['datasheet'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification
 			return;
 		}
-		Montfort_PDF::datasheet( get_queried_object() );
+		add_filter( 'body_class', array( $this, 'datasheet_body_class' ) );
+		add_action( 'wp_footer', array( $this, 'datasheet_print_script' ), 99 );
+	}
+
+	public function datasheet_body_class( $classes ) {
+		$classes[] = 'mt-datasheet';
+		return $classes;
+	}
+
+	public function datasheet_print_script() {
+		echo '<script>window.addEventListener("load",function(){window.setTimeout(function(){window.print();},400);});</script>' . "\n";
 	}
 }

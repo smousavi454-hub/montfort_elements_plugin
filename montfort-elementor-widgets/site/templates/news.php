@@ -8,8 +8,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 Montfort_Site::set_meta(
-	'News & insights — engineering notes from the field',
-	'Articles on equipment behaviour, project delivery, quality and the data behind industrial engineering.',
+	'اخبار و مقالات — یادداشت‌های مهندسی از میدان عمل',
+	'مقالاتی درباره رفتار تجهیزات، اجرای پروژه، کیفیت و داده‌ای که پشت مهندسی صنعتی قرار دارد.',
 	mt_img_url( 'data-center' )
 );
 
@@ -48,15 +48,15 @@ mt_partial(
 	'page-hero',
 	array(
 		'args' => array(
-			'eyebrow' => 'News & insights',
-			'title'   => 'What the equipment taught us.',
-			'lead'    => 'Engineering notes, project updates and the occasional correction of a comfortable assumption.',
+			'eyebrow' => 'اخبار و مقالات',
+			'title'   => 'آنچه تجهیزات به ما آموختند.',
+			'lead'    => 'یادداشت‌های مهندسی، به‌روزرسانی پروژه‌ها و گاهی اصلاح یک فرض راحت.',
 			'image'   => 'data-center',
-			'crumb'   => 'News & insights',
+			'crumb'   => 'اخبار و مقالات',
 			'meta'    => array(
-				'Cadence' => 'Monthly',
-				'Topics'  => '6',
-				'Author'  => 'Engineering team',
+				'تناوب'    => 'ماهانه',
+				'موضوعات'  => '6',
+				'نویسنده'  => 'تیم مهندسی',
 			),
 		),
 	)
@@ -64,12 +64,12 @@ mt_partial(
 ?>
 
 <?php if ( $mt_feature ) : ?>
-	<section class="mt-section mt-section--tight" data-section="Featured">
+	<section class="mt-section mt-section--tight" data-section="مقاله شاخص">
 		<div class="mt-shell">
 			<?php
 			$mt_f_image = get_post_meta( $mt_feature->ID, '_mt_image', true );
 			$mt_f_terms = get_the_terms( $mt_feature->ID, 'mt_topic' );
-			$mt_f_topic = ( $mt_f_terms && ! is_wp_error( $mt_f_terms ) ) ? $mt_f_terms[0]->name : 'Insight';
+			$mt_f_topic = ( $mt_f_terms && ! is_wp_error( $mt_f_terms ) ) ? $mt_f_terms[0]->name : 'مقاله';
 			?>
 			<a class="mt-feature" href="<?php echo esc_url( get_permalink( $mt_feature ) ); ?>">
 				<span class="mt-feature__media">
@@ -79,18 +79,18 @@ mt_partial(
 					<span class="mt-mono"><?php echo esc_html( mt_date( $mt_feature ) ); ?> · <?php echo esc_html( $mt_f_topic ); ?></span>
 					<span class="mt-feature__title"><?php echo esc_html( $mt_feature->post_title ); ?></span>
 					<span class="mt-feature__text"><?php echo esc_html( wp_trim_words( $mt_feature->post_excerpt, 34, '…' ) ); ?></span>
-					<span class="mt-link">Read article<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></span>
+					<span class="mt-link">ادامه مطلب<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></span>
 				</span>
 			</a>
 		</div>
 	</section>
 <?php endif; ?>
 
-<section class="mt-section" data-section="All insights">
+<section class="mt-section" data-section="همه مقالات">
 	<div class="mt-shell">
 		<div class="mt-toolbar">
-			<div class="mt-chips" role="group" aria-label="Filter by topic">
-				<a class="mt-chip<?php echo $mt_topic ? '' : ' is-active'; ?>" href="<?php echo esc_url( mt_page_url( 'news' ) ); ?>">All topics</a>
+			<div class="mt-chips" role="group" aria-label="فیلتر بر اساس موضوع">
+				<a class="mt-chip<?php echo $mt_topic ? '' : ' is-active'; ?>" href="<?php echo esc_url( mt_page_url( 'news' ) ); ?>">همه موضوعات</a>
 				<?php if ( ! is_wp_error( $mt_terms ) ) : ?>
 					<?php foreach ( $mt_terms as $term ) : ?>
 						<a class="mt-chip<?php echo $term->slug === $mt_topic ? ' is-active' : ''; ?>" href="<?php echo esc_url( add_query_arg( 'topic', $term->slug, mt_page_url( 'news' ) ) ); ?>">
@@ -104,21 +104,21 @@ mt_partial(
 				<?php if ( $mt_topic ) : ?>
 					<input type="hidden" name="topic" value="<?php echo esc_attr( $mt_topic ); ?>">
 				<?php endif; ?>
-				<label class="mt-mono" for="mt-news-search">Search insights</label>
+				<label class="mt-mono" for="mt-news-search">جستجو در مقالات</label>
 				<div class="mt-toolbar__field">
-					<input id="mt-news-search" type="search" name="q" value="<?php echo esc_attr( $mt_q ); ?>" placeholder="Digital twin, outage, quality…">
-					<button class="mt-icon-btn" type="submit" aria-label="Search insights"><?php echo mt_icon( 'search' ); // phpcs:ignore ?></button>
+					<input id="mt-news-search" type="search" name="q" value="<?php echo esc_attr( $mt_q ); ?>" placeholder="دوقلوی دیجیتال، توقف، کیفیت…">
+					<button class="mt-icon-btn" type="submit" aria-label="جستجوی مقالات"><?php echo mt_icon( 'search' ); // phpcs:ignore ?></button>
 				</div>
 			</form>
 		</div>
 
 		<div class="mt-results-bar">
 			<p class="mt-mono">
-				<?php echo esc_html( (string) $mt_query->found_posts ); ?> article<?php echo 1 === $mt_query->found_posts ? '' : 's'; ?>
-				<?php if ( $mt_q ) : ?>for “<?php echo esc_html( $mt_q ); ?>”<?php endif; ?>
+				<?php echo esc_html( (string) $mt_query->post_count ); ?> مقاله
+				<?php if ( $mt_q ) : ?>برای «<?php echo esc_html( $mt_q ); ?>»<?php endif; ?>
 			</p>
 			<?php if ( $mt_topic || $mt_q ) : ?>
-				<a class="mt-link" href="<?php echo esc_url( mt_page_url( 'news' ) ); ?>">Clear filters<?php echo mt_icon( 'close' ); // phpcs:ignore ?></a>
+				<a class="mt-link" href="<?php echo esc_url( mt_page_url( 'news' ) ); ?>">پاک کردن فیلترها<?php echo mt_icon( 'close' ); // phpcs:ignore ?></a>
 			<?php endif; ?>
 		</div>
 
@@ -138,16 +138,16 @@ mt_partial(
 			</div>
 		<?php else : ?>
 			<div class="mt-empty">
-				<p class="mt-mono">No results</p>
-				<h2>Nothing published under this filter yet.</h2>
-				<p>Try another topic, or browse all articles.</p>
-				<a class="mt-btn" href="<?php echo esc_url( mt_page_url( 'news' ) ); ?>">Show all insights</a>
+				<p class="mt-mono">بدون نتیجه</p>
+				<h2>هنوز چیزی با این فیلتر منتشر نشده است.</h2>
+				<p>موضوع دیگری را امتحان کنید، یا همه مقالات را ببینید.</p>
+				<a class="mt-btn" href="<?php echo esc_url( mt_page_url( 'news' ) ); ?>">نمایش همه مقالات</a>
 			</div>
 		<?php endif; ?>
 	</div>
 </section>
 
-<?php mt_partial( 'cta', array( 'args' => array( 'title' => 'Get these notes by email.', 'text' => 'Roughly once a month, written by the engineers doing the work.', 'label' => 'Subscribe in the footer', 'url' => '#newsletter' ) ) ); ?>
+<?php mt_partial( 'cta', array( 'args' => array( 'title' => 'این یادداشت‌ها را با ایمیل دریافت کنید.', 'text' => 'تقریباً ماهی یک بار، نوشته مهندسانی که کار را انجام می‌دهند.', 'label' => 'عضویت از فوتر', 'url' => '#newsletter' ) ) ); ?>
 
 <?php
 $mt_body = ob_get_clean();

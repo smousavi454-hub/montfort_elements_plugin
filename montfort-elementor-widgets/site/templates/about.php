@@ -8,8 +8,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 Montfort_Site::set_meta(
-	'About PIONER — engineering, manufacturing and service',
-	'Company overview, mission, history, values and leadership of PIONER Industrial Engineering.',
+	'درباره PIONER — مهندسی، ساخت و خدمات',
+	'معرفی شرکت، مأموریت، تاریخچه، ارزش‌ها و رهبری پایونیر مهندسی صنعتی.',
 	mt_img_url( 'refinery-night' )
 );
 
@@ -27,68 +27,68 @@ mt_partial(
 	'page-hero',
 	array(
 		'args' => array(
-			'eyebrow' => 'Company',
-			'title'   => 'A single organisation for engineering, manufacturing and service.',
-			'lead'    => 'Founded in 1997, PIONER builds and maintains the rotating equipment behind power generation, oil and gas, petrochemical and heavy industry.',
+			'eyebrow' => 'شرکت',
+			'title'   => 'یک سازمان واحد برای مهندسی، ساخت و خدمات.',
+			'lead'    => 'PIONER که در سال 1997 تأسیس شد، ماشین‌آلات دوار پشت تولید برق، نفت و گاز، پتروشیمی و صنایع سنگین را می‌سازد و نگهداری می‌کند.',
 			'image'   => 'refinery-night',
-			'crumb'   => 'About us',
+			'crumb'   => 'درباره ما',
 			'meta'    => array(
-				'Founded'  => mt_config( 'brand.founded', '1997' ),
-				'Based in' => 'Yekaterinburg, Russia',
-				'Team'     => '310+ specialists',
+				'تأسیس'   => mt_config( 'brand.founded', '1997' ),
+				'مقر'     => 'یکاترینبورگ، روسیه',
+				'تیم'     => 'بیش از 310 متخصص',
 			),
 		),
 	)
 );
 ?>
 
-<section class="mt-section" data-section="Overview">
+<section class="mt-section" data-section="نمای کلی">
 	<div class="mt-shell mt-split">
 		<div class="mt-split__text reveal">
 			<div class="mt-section-head__meta">
 				<span class="mt-index">01</span>
-				<span class="mt-eyebrow">Overview</span>
+				<span class="mt-eyebrow">نمای کلی</span>
 			</div>
-			<h2 class="mt-title">We answer for the machine, not just the drawing.</h2>
+			<h2 class="mt-title">ما پاسخگوی ماشین هستیم، نه فقط نقشه.</h2>
 			<p class="mt-body">
-				PIONER began as a machine repair workshop and grew into an engineering and manufacturing company because customers kept asking the same question: who is responsible when the equipment does not perform? Our answer was to keep design, production and field service in one organisation.
+				PIONER کار خود را به‌عنوان کارگاه تعمیر ماشین‌آلات آغاز کرد و به یک شرکت مهندسی و تولیدی تبدیل شد، چون مشتریان همان پرسش را تکرار می‌کردند: وقتی تجهیز کار نکند، چه کسی مسئول است؟ پاسخ ما این بود که طراحی، تولید و خدمات میدانی را در یک سازمان نگه داریم.
 			</p>
 			<p class="mt-body">
-				Today we supply gas and steam turbines, compressors, pumps, heat exchangers and power generation packages, and we maintain them through their service life. The production floor, the calculation office and the commissioning team share one document system, so a tolerance agreed at the design review is the tolerance measured on the floor.
+				امروز توربین‌های گازی و بخار، کمپرسورها، پمپ‌ها، مبدل‌های حرارتی و پکیج‌های تولید برق تأمین می‌کنیم و آن‌ها را در طول عمر خدمت نگهداری می‌کنیم. سالن تولید، دفتر محاسبات و تیم راه‌اندازی از یک سیستم اسناد مشترک استفاده می‌کنند؛ بنابراین تلرانسی که در بازبینی طراحی توافق می‌شود، همان تلرانسی است که روی سالن اندازه‌گیری می‌گردد.
 			</p>
 		</div>
 		<figure class="mt-split__media reveal">
-			<?php echo mt_img( 'turbine-hall', 'Turbine hall with installed generating units', array( 'sizes' => '(max-width: 900px) 100vw, 50vw' ) ); // phpcs:ignore ?>
-			<figcaption class="mt-mono">Turbine hall · 120 MW condensing unit</figcaption>
+			<?php echo mt_img( 'turbine-hall', 'سالن توربین با واحدهای تولید برق نصب‌شده', array( 'sizes' => '(max-width: 900px) 100vw, 50vw' ) ); // phpcs:ignore ?>
+			<figcaption class="mt-mono">سالن توربین · واحد تقطیری 120 مگاواتی</figcaption>
 		</figure>
 	</div>
 </section>
 
-<section class="mt-section mt-section--tight" data-section="Mission">
+<section class="mt-section mt-section--tight" data-section="مأموریت">
 	<div class="mt-shell">
 		<div class="mt-panels">
 			<div class="mt-panel reveal">
-				<p class="mt-eyebrow">Mission</p>
-				<h3>Make industrial equipment behave predictably for its whole service life.</h3>
-				<p>We design for the operating envelope, test against it, and then keep measuring it in service. Reliability is an engineering output, not a promise.</p>
+				<p class="mt-eyebrow">مأموریت</p>
+				<h3>تجهیزات صنعتی را در تمام عمر خدمت، قابل پیش‌بینی کنیم.</h3>
+				<p>برای محدوده بهره‌برداری طراحی می‌کنیم، در برابر آن آزمون می‌گیریم و سپس در سرویس به اندازه‌گیری ادامه می‌دهیم. قابلیت اطمینان یک خروجی مهندسی است، نه یک وعده.</p>
 			</div>
 			<div class="mt-panel reveal">
-				<p class="mt-eyebrow">Vision</p>
-				<h3>A digital record for every machine in operation.</h3>
-				<p>Each unit we deliver leaves with a calibrated model and a baseline. Over time that record becomes the most useful document the plant owns.</p>
+				<p class="mt-eyebrow">چشم‌انداز</p>
+				<h3>یک سابقه دیجیتال برای هر ماشین در حال کار.</h3>
+				<p>هر واحدی که تحویل می‌دهیم با یک مدل کالیبره‌شده و یک خط مبنا خارج می‌شود. با گذشت زمان، این سابقه به سودمندترین سند کارخانه تبدیل می‌شود.</p>
 			</div>
 		</div>
 	</div>
 </section>
 
-<section class="mt-section" data-section="History">
+<section class="mt-section" data-section="تاریخچه">
 	<div class="mt-shell">
 		<?php
 		mt_section_head(
 			array(
 				'index' => '02',
-				'label' => 'History',
-				'title' => 'From a repair workshop to a manufacturing company.',
+				'label' => 'تاریخچه',
+				'title' => 'از کارگاه تعمیر تا شرکت تولیدی.',
 			)
 		);
 		?>
@@ -103,14 +103,14 @@ mt_partial(
 	</div>
 </section>
 
-<section class="mt-section mt-section--alt" data-section="Values">
+<section class="mt-section mt-section--alt" data-section="ارزش‌ها">
 	<div class="mt-shell">
 		<?php
 		mt_section_head(
 			array(
 				'index' => '03',
-				'label' => 'Core values',
-				'title' => 'How the work is actually done.',
+				'label' => 'ارزش‌های بنیادین',
+				'title' => 'کار در عمل چگونه انجام می‌شود.',
 			)
 		);
 		?>
@@ -126,15 +126,15 @@ mt_partial(
 	</div>
 </section>
 
-<section class="mt-section" data-section="Leadership">
+<section class="mt-section" data-section="رهبری">
 	<div class="mt-shell">
 		<?php
 		mt_section_head(
 			array(
 				'index' => '04',
-				'label' => 'Leadership',
-				'title' => 'Who is accountable for what.',
-				'lead'  => 'Role mandates rather than photographs: the company adds names and biographies as it publishes them.',
+				'label' => 'رهبری',
+				'title' => 'چه کسی پاسخگوی چه چیزی است.',
+				'lead'  => 'شرح نقش‌ها به‌جای عکس: شرکت نام‌ها و سوابق را هر زمان که منتشر شد اضافه می‌کند.',
 			)
 		);
 		?>
@@ -150,14 +150,14 @@ mt_partial(
 	</div>
 </section>
 
-<section class="mt-section mt-section--alt" data-section="Capability">
+<section class="mt-section mt-section--alt" data-section="توانمندی">
 	<div class="mt-shell">
 		<?php
 		mt_section_head(
 			array(
 				'index' => '05',
-				'label' => 'Engineering expertise',
-				'title' => 'The disciplines behind every contract.',
+				'label' => 'تخصص مهندسی',
+				'title' => 'تخصص‌هایی که پشت هر قرارداد قرار دارند.',
 			)
 		);
 		?>
@@ -176,19 +176,19 @@ mt_partial(
 	</div>
 </section>
 
-<section class="mt-section" id="quality" data-section="Quality">
+<section class="mt-section" id="quality" data-section="کیفیت">
 	<div class="mt-shell mt-split">
 		<div class="mt-split__text">
 			<div class="mt-section-head__meta">
 				<span class="mt-index">06</span>
-				<span class="mt-eyebrow">Standards &amp; certification</span>
+				<span class="mt-eyebrow">استانداردها و گواهی‌ها</span>
 			</div>
-			<h2 class="mt-title">Quality commitment.</h2>
+			<h2 class="mt-title">تعهد به کیفیت.</h2>
 			<p class="mt-body">
-				Every order carries an inspection and test plan agreed with the customer before manufacturing starts. Material certificates, dimensional records and test results are compiled into the handover dossier.
+				هر سفارش پیش از آغاز ساخت، برنامه بازرسی و آزمونی دارد که با مشتری توافق شده است. گواهی مواد، سوابق ابعادی و نتایج آزمون در پرونده تحویل گردآوری می‌شوند.
 			</p>
 			<p class="mt-body">
-				Our quality management system is certified to ISO 9001:2015. Design and fabrication practice follows the reference standards below, applied according to the equipment type and the customer specification.
+				سیستم مدیریت کیفیت ما بر اساس ISO 9001:2015 گواهی شده است. رویه طراحی و ساخت از استانداردهای مرجع زیر پیروی می‌کند و بر حسب نوع تجهیز و مشخصات مشتری اعمال می‌شود.
 			</p>
 		</div>
 		<ul class="mt-standards">
@@ -202,7 +202,7 @@ mt_partial(
 	</div>
 </section>
 
-<?php mt_partial( 'cta', array( 'args' => array( 'title' => 'Talk to the team behind the equipment.', 'text' => 'Engineering, service and commercial contacts in one place.', 'label' => 'Contact us' ) ) ); ?>
+<?php mt_partial( 'cta', array( 'args' => array( 'title' => 'با تیم پشت تجهیزات گفتگو کنید.', 'text' => 'تماس‌های مهندسی، خدمات و بازرگانی در یک جا.', 'label' => 'تماس با ما' ) ) ); ?>
 
 <?php
 $mt_body = ob_get_clean();

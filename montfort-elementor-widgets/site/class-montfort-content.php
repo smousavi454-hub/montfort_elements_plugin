@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 final class Montfort_Content {
 
-	const VERSION = '1.0.0';
+	const VERSION = '1.1.0';
 
 	private static $instance = null;
 
@@ -37,10 +37,10 @@ final class Montfort_Content {
 			'mt_product',
 			array(
 				'labels'       => array(
-					'name'          => 'Products',
-					'singular_name' => 'Product',
-					'add_new_item'  => 'Add product',
-					'edit_item'     => 'Edit product',
+					'name'          => 'محصولات',
+					'singular_name' => 'محصول',
+					'add_new_item'  => 'افزودن محصول',
+					'edit_item'     => 'ویرایش محصول',
 				),
 				'public'       => true,
 				'has_archive'  => false,
@@ -55,9 +55,9 @@ final class Montfort_Content {
 			'mt_project',
 			array(
 				'labels'       => array(
-					'name'          => 'Projects',
-					'singular_name' => 'Project',
-					'add_new_item'  => 'Add project',
+					'name'          => 'پروژه‌ها',
+					'singular_name' => 'پروژه',
+					'add_new_item'  => 'افزودن پروژه',
 				),
 				'public'       => true,
 				'has_archive'  => false,
@@ -72,9 +72,9 @@ final class Montfort_Content {
 			'mt_article',
 			array(
 				'labels'       => array(
-					'name'          => 'Insights',
-					'singular_name' => 'Article',
-					'add_new_item'  => 'Add article',
+					'name'          => 'مقالات',
+					'singular_name' => 'مقاله',
+					'add_new_item'  => 'افزودن مقاله',
 				),
 				'public'       => true,
 				'has_archive'  => false,
@@ -89,8 +89,8 @@ final class Montfort_Content {
 			'mt_service',
 			array(
 				'labels'          => array(
-					'name'          => 'Services',
-					'singular_name' => 'Service',
+					'name'          => 'خدمات',
+					'singular_name' => 'خدمت',
 				),
 				'public'          => false,
 				'show_ui'         => true,
@@ -105,8 +105,8 @@ final class Montfort_Content {
 			'mt_industry',
 			array(
 				'labels'          => array(
-					'name'          => 'Industries',
-					'singular_name' => 'Industry',
+					'name'          => 'صنایع',
+					'singular_name' => 'صنعت',
 				),
 				'public'          => false,
 				'show_ui'         => true,
@@ -121,8 +121,8 @@ final class Montfort_Content {
 			'mt_inquiry',
 			array(
 				'labels'          => array(
-					'name'          => 'Inquiries',
-					'singular_name' => 'Inquiry',
+					'name'          => 'درخواست‌ها',
+					'singular_name' => 'درخواست',
 				),
 				'public'          => false,
 				'show_ui'         => true,
@@ -137,8 +137,8 @@ final class Montfort_Content {
 			'mt_subscriber',
 			array(
 				'labels'          => array(
-					'name'          => 'Subscribers',
-					'singular_name' => 'Subscriber',
+					'name'          => 'مشترکان خبرنامه',
+					'singular_name' => 'مشترک',
 				),
 				'public'          => false,
 				'show_ui'         => true,
@@ -153,7 +153,7 @@ final class Montfort_Content {
 			'mt_product_cat',
 			array( 'mt_product' ),
 			array(
-				'labels'       => array( 'name' => 'Product categories', 'singular_name' => 'Product category' ),
+				'labels'       => array( 'name' => 'دسته‌بندی محصولات', 'singular_name' => 'دسته محصول' ),
 				'public'       => true,
 				'hierarchical' => true,
 				'rewrite'      => array( 'slug' => 'product-category' ),
@@ -165,7 +165,7 @@ final class Montfort_Content {
 			'mt_sector',
 			array( 'mt_project' ),
 			array(
-				'labels'       => array( 'name' => 'Sectors', 'singular_name' => 'Sector' ),
+				'labels'       => array( 'name' => 'بخش‌ها', 'singular_name' => 'بخش' ),
 				'public'       => true,
 				'hierarchical' => true,
 				'rewrite'      => array( 'slug' => 'sector' ),
@@ -177,7 +177,7 @@ final class Montfort_Content {
 			'mt_topic',
 			array( 'mt_article' ),
 			array(
-				'labels'       => array( 'name' => 'Topics', 'singular_name' => 'Topic' ),
+				'labels'       => array( 'name' => 'موضوعات', 'singular_name' => 'موضوع' ),
 				'public'       => true,
 				'hierarchical' => true,
 				'rewrite'      => array( 'slug' => 'topic' ),
@@ -220,14 +220,14 @@ final class Montfort_Content {
 	 */
 	private function seed_pages() {
 		$pages = array(
-			'about'      => array( 'About us', 'Company overview, mission, history and leadership.' ),
-			'products'   => array( 'Products', 'Rotating equipment, systems and digital products.' ),
-			'services'   => array( 'Services', 'Engineering, manufacturing, installation and service.' ),
-			'industries' => array( 'Industries', 'Sectors served by our equipment and engineering.' ),
-			'projects'   => array( 'Projects', 'Selected projects and technical dossiers.' ),
-			'technology' => array( 'Technology', 'Digital twin, simulation and monitoring.' ),
-			'news'       => array( 'News & insights', 'Engineering articles, project updates and company news.' ),
-			'contact'    => array( 'Contact', 'Contact form, offices and regional representatives.' ),
+			'about'      => array( 'درباره ما', 'معرفی شرکت، مأموریت، تاریخچه و رهبری.' ),
+			'products'   => array( 'محصولات', 'ماشین‌آلات دوار، سیستم‌ها و محصولات دیجیتال.' ),
+			'services'   => array( 'خدمات', 'مهندسی، ساخت، نصب و سرویس.' ),
+			'industries' => array( 'صنایع', 'بخش‌هایی که تجهیزات و مهندسی ما به آن‌ها خدمت می‌کند.' ),
+			'projects'   => array( 'پروژه‌ها', 'پروژه‌های منتخب و پرونده‌های فنی.' ),
+			'technology' => array( 'فناوری', 'دوقلوی دیجیتال، شبیه‌سازی و پایش.' ),
+			'news'       => array( 'اخبار و بینش‌ها', 'مقالات مهندسی، به‌روزرسانی پروژه‌ها و اخبار شرکت.' ),
+			'contact'    => array( 'تماس', 'فرم تماس، دفاتر و نمایندگان منطقه‌ای.' ),
 		);
 
 		foreach ( $pages as $slug => $data ) {
@@ -259,9 +259,15 @@ final class Montfort_Content {
 		$data = mt_content_data();
 
 		foreach ( $data['product_categories'] as $slug => $name ) {
-			if ( ! term_exists( $slug, 'mt_product_cat' ) ) {
-				wp_insert_term( $name, 'mt_product_cat', array( 'slug' => $slug ) );
-			}
+			$this->sync_term( $name, 'mt_product_cat', $slug );
+		}
+
+		foreach ( $data['sectors'] as $slug => $name ) {
+			$this->sync_term( $name, 'mt_sector', $slug );
+		}
+
+		foreach ( $data['topics'] as $slug => $name ) {
+			$this->sync_term( $name, 'mt_topic', $slug );
 		}
 
 		foreach ( $data['products'] as $index => $item ) {
@@ -364,6 +370,21 @@ final class Montfort_Content {
 		}
 	}
 
+	/**
+	 * Creates a term, or renames the existing one with that slug, so a language
+	 * change updates labels without orphaning the posts already assigned.
+	 */
+	private function sync_term( $name, $taxonomy, $slug ) {
+		$term = get_term_by( 'slug', $slug, $taxonomy );
+		if ( $term instanceof WP_Term ) {
+			if ( $term->name !== $name ) {
+				wp_update_term( $term->term_id, $taxonomy, array( 'name' => $name ) );
+			}
+			return;
+		}
+		wp_insert_term( $name, $taxonomy, array( 'slug' => $slug ) );
+	}
+
 	private function upsert( $type, $slug, $title, $body, $summary, $meta ) {
 		$existing = get_page_by_path( $slug, OBJECT, $type );
 		$args     = array(
@@ -396,11 +417,11 @@ final class Montfort_Content {
 	public function inquiry_columns( $columns ) {
 		return array(
 			'cb'         => isset( $columns['cb'] ) ? $columns['cb'] : '',
-			'title'      => 'Contact',
-			'mt_email'   => 'Email',
-			'mt_company' => 'Company',
-			'mt_type'    => 'Inquiry type',
-			'date'       => 'Received',
+			'title'      => 'تماس',
+			'mt_email'   => 'ایمیل',
+			'mt_company' => 'شرکت',
+			'mt_type'    => 'نوع درخواست',
+			'date'       => 'دریافت',
 		);
 	}
 

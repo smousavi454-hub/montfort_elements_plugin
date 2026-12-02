@@ -12,16 +12,16 @@ if ( ! defined( 'ABSPATH' ) ) {
 $args = wp_parse_args(
 	isset( $args ) ? $args : array(),
 	array(
-		'eyebrow' => 'Next step',
-		'title'   => "LET'S BUILD THE FUTURE OF INDUSTRY TOGETHER.",
-		'text'    => 'Connect with our engineering team to explore solutions for your next industrial project.',
-		'label'   => 'Contact our experts',
+		'eyebrow' => 'گام بعدی',
+		'title'   => 'آینده صنعت را با هم می‌سازیم.',
+		'text'    => 'با تیم مهندسی ما در تماس باشید تا راهکار مناسب پروژه صنعتی بعدی شما را بررسی کنیم.',
+		'label'   => 'گفتگو با متخصصان ما',
 		'url'     => mt_page_url( 'contact' ),
 		'image'   => 'power-sunset',
 	)
 );
 ?>
-<section class="mt-cta" data-section="Contact">
+<section class="mt-cta" data-section="تماس">
 	<div class="mt-cta__media" aria-hidden="true">
 		<?php echo mt_img( $args['image'], '', array( 'sizes' => '100vw' ) ); // phpcs:ignore ?>
 	</div>

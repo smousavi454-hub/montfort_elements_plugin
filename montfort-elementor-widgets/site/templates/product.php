@@ -37,22 +37,22 @@ mt_partial(
 	'page-hero',
 	array(
 		'args' => array(
-			'eyebrow' => $mt_cat ? $mt_cat->name : 'Product',
+			'eyebrow' => $mt_cat ? $mt_cat->name : 'محصول',
 			'title'   => $mt_post->post_title,
 			'lead'    => $mt_post->post_excerpt,
 			'image'   => $mt_image,
-			'crumb'   => $mt_cat ? $mt_cat->name : 'Products',
+			'crumb'   => $mt_cat ? $mt_cat->name : 'محصولات',
 			'meta'    => array(
-				'Category' => $mt_cat ? $mt_cat->name : 'Equipment',
-				'Datasheet'=> 'PDF, generated from this page',
-				'Standards'=> 'Project-specific',
+				'دسته'      => $mt_cat ? $mt_cat->name : 'تجهیزات',
+				'برگه داده' => 'PDF، تولیدشده از همین صفحه',
+				'استاندارد' => 'بر اساس پروژه',
 			),
 		),
 	)
 );
 ?>
 
-<section class="mt-section" data-section="Overview">
+<section class="mt-section" data-section="نمای کلی">
 	<div class="mt-shell mt-product">
 		<div class="mt-product__main">
 			<div class="mt-prose">
@@ -61,7 +61,7 @@ mt_partial(
 
 			<?php if ( is_array( $mt_features ) && $mt_features ) : ?>
 				<div class="mt-product__features">
-					<h2 class="mt-title mt-title--sm">Scope includes</h2>
+					<h2 class="mt-title mt-title--sm">دامنه تحویل شامل</h2>
 					<ul class="mt-checklist">
 						<?php foreach ( $mt_features as $feature ) : ?>
 							<li><?php echo mt_icon( 'check' ); // phpcs:ignore ?><span><?php echo esc_html( $feature ); ?></span></li>
@@ -74,7 +74,7 @@ mt_partial(
 		<aside class="mt-product__aside">
 			<?php if ( is_array( $mt_specs ) && $mt_specs ) : ?>
 				<div class="mt-card">
-					<p class="mt-eyebrow">Technical specification</p>
+					<p class="mt-eyebrow">مشخصات فنی</p>
 					<dl class="mt-specs">
 						<?php foreach ( $mt_specs as $label => $value ) : ?>
 							<div>
@@ -83,35 +83,35 @@ mt_partial(
 							</div>
 						<?php endforeach; ?>
 					</dl>
-					<p class="mt-mono mt-card__note">Indicative range — final values confirmed at proposal stage.</p>
+					<p class="mt-mono mt-card__note">محدوده راهنما — مقادیر نهایی در مرحله پیشنهاد تأیید می‌شوند.</p>
 				</div>
 			<?php endif; ?>
 
 			<div class="mt-card mt-card--accent">
-				<p class="mt-eyebrow">Documents</p>
-				<a class="mt-download" href="<?php echo esc_url( $mt_datasheet ); ?>">
+				<p class="mt-eyebrow">مستندات</p>
+				<a class="mt-download" href="<?php echo esc_url( $mt_datasheet ); ?>" target="_blank" rel="noopener">
 					<?php echo mt_icon( 'download' ); // phpcs:ignore ?>
 					<span>
-						<strong>Technical datasheet</strong>
+						<strong>برگه داده فنی</strong>
 						<span class="mt-mono">PDF · <?php echo esc_html( $mt_post->post_title ); ?></span>
 					</span>
 				</a>
-				<a class="mt-btn mt-btn--block" href="#contact-form">Request a quote<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
+				<a class="mt-btn mt-btn--block" href="#contact-form">درخواست پیش‌فاکتور<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
 			</div>
 		</aside>
 	</div>
 </section>
 
-<section class="mt-section mt-section--alt" id="quote" data-section="Request a quote">
+<section class="mt-section mt-section--alt" id="quote" data-section="درخواست پیش‌فاکتور">
 	<div class="mt-shell mt-form-layout">
 		<div class="mt-form-layout__intro">
-			<p class="mt-eyebrow">Quotation</p>
-			<h2 class="mt-title">Request a quotation for the <?php echo esc_html( $mt_post->post_title ); ?>.</h2>
-			<p class="mt-body">Tell us the duty, medium, site conditions and required delivery. We will reply with a configuration, a performance curve and an indicative price band.</p>
+			<p class="mt-eyebrow">استعلام قیمت</p>
+			<h2 class="mt-title">درخواست پیش‌فاکتور برای <?php echo esc_html( $mt_post->post_title ); ?>.</h2>
+			<p class="mt-body">کارکرد، سیال، شرایط سایت و زمان تحویل مورد نیاز را بگویید. با یک پیکربندی، منحنی عملکرد و بازه قیمت تقریبی پاسخ می‌دهیم.</p>
 			<dl class="mt-kv">
-				<div><dt class="mt-mono">Response</dt><dd>1 business day</dd></div>
-				<div><dt class="mt-mono">Quote validity</dt><dd>60 days</dd></div>
-				<div><dt class="mt-mono">Contact</dt><dd><?php echo esc_html( mt_config( 'contact.sales_email' ) ); ?></dd></div>
+				<div><dt class="mt-mono">پاسخ</dt><dd>۱ روز کاری</dd></div>
+				<div><dt class="mt-mono">اعتبار پیش‌فاکتور</dt><dd>۶۰ روز</dd></div>
+				<div><dt class="mt-mono">تماس</dt><dd><?php echo esc_html( mt_config( 'contact.sales_email' ) ); ?></dd></div>
 			</dl>
 		</div>
 		<div class="mt-form-layout__form">
@@ -120,8 +120,8 @@ mt_partial(
 				'contact-form',
 				array(
 					'args' => array(
-						'subject' => 'Quotation — ' . $mt_post->post_title,
-						'type'    => 'Product quotation',
+						'subject' => 'استعلام قیمت — ' . $mt_post->post_title,
+						'type'    => 'پیش‌فاکتور محصول',
 						'product' => $mt_post->post_title,
 						'compact' => true,
 					),
@@ -143,15 +143,15 @@ $mt_related = mt_posts( 'mt_product', 3, $mt_related_args );
 
 if ( $mt_related->have_posts() ) :
 	?>
-	<section class="mt-section" data-section="Related equipment">
+	<section class="mt-section" data-section="تجهیزات مرتبط">
 		<div class="mt-shell">
 			<?php
 			mt_section_head(
 				array(
-					'label'      => 'Related equipment',
-					'title'      => 'Other equipment in this line.',
+					'label'      => 'تجهیزات مرتبط',
+					'title'      => 'سایر تجهیزات این خط.',
 					'link'       => mt_page_url( 'products' ),
-					'link_label' => 'All products',
+					'link_label' => 'همه محصولات',
 				)
 			);
 			?>

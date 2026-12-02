@@ -146,6 +146,8 @@
 		}
 		var prev = $('[data-rail-prev]', wrap);
 		var next = $('[data-rail-next]', wrap);
+		// Right-to-left layouts scroll the other way, so the buttons follow the text direction.
+		var rtl = 'rtl' === document.documentElement.getAttribute('dir') ? -1 : 1;
 
 		function step() {
 			var card = rail.firstElementChild;
@@ -154,12 +156,12 @@
 
 		if (prev) {
 			prev.addEventListener('click', function () {
-				rail.scrollBy({ left: -step(), behavior: reduceMotion ? 'auto' : 'smooth' });
+				rail.scrollBy({ left: -step() * rtl, behavior: reduceMotion ? 'auto' : 'smooth' });
 			});
 		}
 		if (next) {
 			next.addEventListener('click', function () {
-				rail.scrollBy({ left: step(), behavior: reduceMotion ? 'auto' : 'smooth' });
+				rail.scrollBy({ left: step() * rtl, behavior: reduceMotion ? 'auto' : 'smooth' });
 			});
 		}
 
@@ -284,7 +286,7 @@
 						var index = sections.indexOf(entry.target) + 1;
 						var label = entry.target.getAttribute('data-section');
 						sectionLabel.textContent =
-							'Section ' + ('0' + index).slice(-2) + ' — ' + label;
+							'بخش ' + ('0' + index).slice(-2) + ' — ' + label;
 					}
 				});
 			},

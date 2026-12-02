@@ -202,7 +202,7 @@ function mt_icon( $name, $class = '' ) {
 		return '';
 	}
 
-	return '<svg class="mt-icon ' . esc_attr( $class ) . '" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . $icons[ $name ] . '</svg>';
+	return '<svg class="mt-icon mt-icon--' . esc_attr( $name ) . ( $class ? ' ' . esc_attr( $class ) : '' ) . '" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . $icons[ $name ] . '</svg>';
 }
 
 /**
@@ -290,10 +290,43 @@ function mt_posts( $type, $limit = -1, $args = array() ) {
 }
 
 /**
- * Format a date as an editorial mono label.
+ * Gregorian to Jalali conversion, used for Persian dates.
+ *
+ * @param int $gy Year.
+ * @param int $gm Month.
+ * @param int $gd Day.
+ * @return array [year, month, day]
+ */
+function mt_jalali_parts( $gy, $gm, $gd ) {
+	$g_d_m = array( 0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334 );
+	$gy2   = $gm > 2 ? $gy + 1 : $gy;
+	$days  = 355666 + ( 365 * $gy ) + intdiv( $gy2 + 3, 4 ) - intdiv( $gy2 + 99, 100 ) + intdiv( $gy2 + 399, 400 ) + $gd + $g_d_m[ $gm - 1 ];
+	$jy    = -1595 + ( 33 * intdiv( $days, 12053 ) );
+	$days %= 12053;
+	$jy   += 4 * intdiv( $days, 1461 );
+	$days %= 1461;
+	if ( $days > 365 ) {
+		$jy  += intdiv( $days - 1, 365 );
+		$days = ( $days - 1 ) % 365;
+	}
+	if ( $days < 186 ) {
+		$jm = 1 + intdiv( $days, 31 );
+		$jd = 1 + ( $days % 31 );
+	} else {
+		$jm = 7 + intdiv( $days - 186, 30 );
+		$jd = 1 + ( ( $days - 186 ) % 30 );
+	}
+	return array( $jy, $jm, $jd );
+}
+
+/**
+ * Format a date as a Persian editorial mono label.
  */
 function mt_date( $post ) {
-	return date_i18n( 'j M Y', strtotime( $post->post_date ) );
+	$time   = strtotime( $post->post_date );
+	$months = array( 'فروردین', 'اردیبهشت', 'خرداد', 'تیر', 'مرداد', 'شهریور', 'مهر', 'آبان', 'آذر', 'دی', 'بهمن', 'اسفند' );
+	list( $jy, $jm, $jd ) = mt_jalali_parts( (int) date( 'Y', $time ), (int) date( 'n', $time ), (int) date( 'j', $time ) );
+	return $jd . ' ' . $months[ $jm - 1 ] . ' ' . $jy;
 }
 
 /**

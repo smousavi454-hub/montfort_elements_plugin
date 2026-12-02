@@ -8,8 +8,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 Montfort_Site::set_meta(
-	'Technology — digital twin, simulation and predictive maintenance',
-	'Digital twin, CFD and FEA simulation, predictive maintenance, industrial IoT and monitoring for rotating equipment.',
+	'فناوری — دوقلوی دیجیتال، شبیه‌سازی و نگهداری پیش‌بینانه',
+	'دوقلوی دیجیتال، شبیه‌سازی CFD و FEA، نگهداری پیش‌بینانه، اینترنت اشیای صنعتی و پایش برای ماشین‌آلات دوار.',
 	mt_img_url( 'data-center' )
 );
 
@@ -23,37 +23,37 @@ mt_partial(
 	'page-hero',
 	array(
 		'args' => array(
-			'eyebrow' => 'Technology & innovation',
-			'title'   => 'The machine and its model, delivered together.',
-			'lead'    => 'Simulation decides the design, monitoring proves it in service, and both use the same model. This is how equipment stops being a black box after handover.',
+			'eyebrow' => 'فناوری و نوآوری',
+			'title'   => 'ماشین و مدل آن، با هم تحویل می‌شوند.',
+			'lead'    => 'شبیه‌سازی طراحی را تعیین می‌کند، پایش آن را در سرویس اثبات می‌کند و هر دو از یک مدل استفاده می‌کنند. اینگونه است که تجهیز پس از تحویل دیگر یک جعبه سیاه نیست.',
 			'image'   => 'data-center',
-			'crumb'   => 'Technology',
+			'crumb'   => 'فناوری',
 			'meta'    => array(
-				'Discipline' => 'Digital engineering',
-				'Delivered'  => 'Model + baseline with every unit',
-				'Data'       => 'On customer infrastructure',
+				'تخصص'      => 'مهندسی دیجیتال',
+				'تحویل'     => 'مدل و خط مبنا با هر واحد',
+				'داده'      => 'روی زیرساخت مشتری',
 			),
 		),
 	)
 );
 ?>
 
-<section class="mt-section" data-section="Digital twin">
+<section class="mt-section" data-section="دوقلوی دیجیتال">
 	<div class="mt-shell">
 		<?php
 		mt_section_head(
 			array(
 				'index' => '01',
-				'label' => 'Physical / digital',
-				'title' => 'Move the slider: the same machine, instrumented.',
-				'lead'  => 'The overlay is the digital twin view — sensor channels, thermal map and predicted wear on the equipment you can see.',
+				'label' => 'فیزیکی / دیجیتال',
+				'title' => 'اسلایدر را جابه‌جا کنید: همان ماشین، این بار با سنسور.',
+				'lead'  => 'لایه رویی، نمای دوقلوی دیجیتال است — کانال‌های سنسور، نقشه حرارتی و سایش پیش‌بینی‌شده روی تجهیزی که می‌بینید.',
 			)
 		);
 		?>
 
 		<div class="mt-scrub" data-scrub>
 			<div class="mt-scrub__stage">
-				<?php echo mt_img( 'turbine-hall', 'Installed steam turbine in a plant hall', array( 'sizes' => '(max-width: 900px) 100vw, 1200px' ) ); // phpcs:ignore ?>
+				<?php echo mt_img( 'turbine-hall', 'توربین بخار نصب‌شده در سالن نیروگاه', array( 'sizes' => '(max-width: 900px) 100vw, 1200px' ) ); // phpcs:ignore ?>
 
 				<div class="mt-scrub__overlay" data-scrub-overlay aria-hidden="true">
 					<?php echo mt_img( 'turbine-hall', '', array( 'sizes' => '(max-width: 900px) 100vw, 1200px' ) ); // phpcs:ignore ?>
@@ -67,23 +67,23 @@ mt_partial(
 			</div>
 
 			<div class="mt-scrub__control">
-				<label class="mt-mono" for="mt-scrub-range">Physical</label>
-				<input id="mt-scrub-range" type="range" min="0" max="100" value="52" step="1" data-scrub-input aria-label="Reveal digital twin overlay">
-				<span class="mt-mono">Digital twin</span>
+				<label class="mt-mono" for="mt-scrub-range">فیزیکی</label>
+				<input id="mt-scrub-range" type="range" min="0" max="100" value="52" step="1" data-scrub-input aria-label="نمایش لایه دوقلوی دیجیتال">
+				<span class="mt-mono">دوقلوی دیجیتال</span>
 			</div>
 		</div>
 	</div>
 </section>
 
-<section class="mt-section mt-section--alt" data-section="Capabilities">
+<section class="mt-section mt-section--alt" data-section="توانمندی‌ها">
 	<div class="mt-shell">
 		<?php
 		mt_section_head(
 			array(
 				'index' => '02',
-				'label' => 'Six capabilities',
-				'title' => 'What the digital layer actually does.',
-				'lead'  => 'Each capability has a defined deliverable and a measurable output — not a platform licence.',
+				'label' => 'شش توانمندی',
+				'title' => 'لایه دیجیتال واقعاً چه کاری انجام می‌دهد.',
+				'lead'  => 'هر توانمندی یک خروجی مشخص و یک نتیجه قابل اندازه‌گیری دارد — نه یک لایسنس پلتفرم.',
 			)
 		);
 		?>
@@ -109,23 +109,23 @@ mt_partial(
 	</div>
 </section>
 
-<section class="mt-section" data-section="R&amp;D">
+<section class="mt-section" data-section="تحقیق و توسعه">
 	<div class="mt-shell mt-split">
 		<div class="mt-split__text">
-			<p class="mt-eyebrow">Research &amp; development</p>
-			<h2 class="mt-title">Test data beats opinion.</h2>
-			<p class="mt-body">Our development work is organised around the test bench: a new blade profile, seal arrangement or control strategy is only adopted after it has been measured. Current programmes cover hydrogen-rich gas compression, part-load steam turbine efficiency and bearing wear prediction.</p>
-			<p class="mt-body">Customers join these programmes as pilot sites. The equipment is instrumented at our cost, and the resulting data is shared with the plant engineering team.</p>
-			<a class="mt-link" href="<?php echo esc_url( mt_page_url( 'contact' ) ); ?>">Discuss a pilot project<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
+			<p class="mt-eyebrow">تحقیق و توسعه</p>
+			<h2 class="mt-title">داده آزمون بر نظر شخصی پیروز می‌شود.</h2>
+			<p class="mt-body">کار توسعه ما حول میز آزمون سازمان یافته است: پروفیل پره جدید، آرایش سیل یا راهبرد کنترل تنها پس از اندازه‌گیری پذیرفته می‌شود. برنامه‌های جاری، تراکم گاز غنی از هیدروژن، بازده توربین بخار در بار جزئی و پیش‌بینی سایش یاتاقان را پوشش می‌دهد.</p>
+			<p class="mt-body">مشتریان به‌عنوان سایت پایلوت به این برنامه‌ها می‌پیوندند. تجهیزات به هزینه ما به سنسور مجهز می‌شوند و داده حاصل با تیم مهندسی کارخانه به اشتراک گذاشته می‌شود.</p>
+			<a class="mt-link" href="<?php echo esc_url( mt_page_url( 'contact' ) ); ?>">گفتگو درباره یک پروژه پایلوت<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
 		</div>
 		<figure class="mt-split__media">
-			<?php echo mt_img( 'control-room', 'Plant control room with monitoring consoles', array( 'sizes' => '(max-width: 900px) 100vw, 50vw' ) ); // phpcs:ignore ?>
-			<figcaption class="mt-mono">Control room · fleet monitoring</figcaption>
+			<?php echo mt_img( 'control-room', 'اتاق کنترل کارخانه با کنسول‌های پایش', array( 'sizes' => '(max-width: 900px) 100vw, 50vw' ) ); // phpcs:ignore ?>
+			<figcaption class="mt-mono">اتاق کنترل · پایش ناوگان</figcaption>
 		</figure>
 	</div>
 </section>
 
-<?php mt_partial( 'cta', array( 'args' => array( 'title' => 'Put your fleet on a measurable baseline.', 'text' => 'We can instrument an existing machine and deliver its first calibrated model.', 'label' => 'Talk to the digital team' ) ) ); ?>
+<?php mt_partial( 'cta', array( 'args' => array( 'title' => 'ناوگان خود را روی یک خط مبنای قابل اندازه‌گیری بگذارید.', 'text' => 'می‌توانیم یک ماشین موجود را به سنسور مجهز کنیم و نخستین مدل کالیبره‌شده آن را تحویل دهیم.', 'label' => 'گفتگو با تیم دیجیتال' ) ) ); ?>
 
 <?php
 $mt_body = ob_get_clean();

@@ -23,8 +23,8 @@
 	--gutter: clamp(20px, 4vw, 64px);
 	--header-h: 84px;
 	--ease: cubic-bezier(0.22, 0.61, 0.36, 1);
-	--font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-	--font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	--font-sans: "Vazirmatn", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	--font-mono: "JetBrains Mono", "Vazirmatn", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
 *,
@@ -3983,5 +3983,251 @@ a:hover .mt-scan,
 
 	.mt-hero__img {
 		transform: none;
+	}
+}
+
+/* --------------------------------------------------------------------------
+   Persian (fa) — right-to-left layer
+   Mirrors the directional rules above for RTL and relaxes the Latin type
+   metrics (tight leading, wide tracking, uppercase) for the Arabic script.
+   -------------------------------------------------------------------------- */
+
+[dir="rtl"] body.mt-site {
+	line-height: 1.75;
+}
+
+[dir="rtl"] .mt-mono,
+[dir="rtl"] .mt-eyebrow,
+[dir="rtl"] .mt-index {
+	font-size: 0.75rem;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+[dir="rtl"] .mt-link,
+[dir="rtl"] .mt-btn,
+[dir="rtl"] .mt-nav__link,
+[dir="rtl"] .mt-chip,
+[dir="rtl"] .mt-drawer__toggle,
+[dir="rtl"] .mt-drawer__link,
+[dir="rtl"] .mt-mega__title,
+[dir="rtl"] .mt-footer__title,
+[dir="rtl"] .mt-result__title,
+[dir="rtl"] .mt-feature__title,
+[dir="rtl"] .mt-logo__word {
+	letter-spacing: 0;
+}
+
+[dir="rtl"] .mt-btn,
+[dir="rtl"] .mt-link {
+	text-transform: none;
+}
+
+[dir="rtl"] .mt-logo__word {
+	letter-spacing: 0.18em;
+}
+
+[dir="rtl"] .mt-title,
+[dir="rtl"] .mt-page-hero__title,
+[dir="rtl"] .mt-article__title,
+[dir="rtl"] .mt-cta__title,
+[dir="rtl"] .mt-panel h3,
+[dir="rtl"] .mt-cap__title,
+[dir="rtl"] .mt-value h3,
+[dir="rtl"] .mt-quality__item h3,
+[dir="rtl"] .mt-tech-card h3,
+[dir="rtl"] .mt-service__title,
+[dir="rtl"] .mt-project-card__title,
+[dir="rtl"] .mt-product-card__title,
+[dir="rtl"] .mt-article-card__title,
+[dir="rtl"] .mt-404__title {
+	line-height: 1.35;
+	letter-spacing: 0;
+}
+
+[dir="rtl"] .mt-hero__title {
+	font-size: clamp(1.9rem, 5vw, 5.4rem);
+	line-height: 1.28;
+	letter-spacing: 0;
+}
+
+[dir="rtl"] .mt-icon--arrow-right,
+[dir="rtl"] .mt-icon--arrow-left,
+[dir="rtl"] .mt-icon--arrow-up-right {
+	transform: scaleX(-1);
+}
+
+[dir="rtl"] .mt-link:hover .mt-icon,
+[dir="rtl"] .mt-btn:hover .mt-icon {
+	transform: translateX(-4px) scaleX(-1);
+}
+
+[dir="rtl"] .mt-skip {
+	left: auto;
+	right: 12px;
+}
+
+[dir="rtl"] .mt-dot {
+	margin-right: 0;
+	margin-left: 8px;
+}
+
+[dir="rtl"] .mt-nav {
+	margin-left: 0;
+	margin-right: auto;
+}
+
+[dir="rtl"] .mt-search__close {
+	right: auto;
+	left: 0;
+}
+
+[dir="rtl"] .mt-hero__scroll {
+	right: auto;
+	left: var(--gutter);
+}
+
+[dir="rtl"] .mt-hero__stat {
+	border-right: 0;
+	border-left: 1px solid rgba(242, 245, 247, 0.1);
+}
+
+[dir="rtl"] .mt-hero__stat:last-child {
+	border-left: 0;
+}
+
+[dir="rtl"] .mt-hero__stat-suffix {
+	margin-left: 0;
+	margin-right: 2px;
+}
+
+[dir="rtl"] .mt-caps {
+	border-left: 0;
+	border-right: 1px solid var(--line);
+}
+
+[dir="rtl"] .mt-cap {
+	border-right: 0;
+	border-left: 1px solid var(--line);
+}
+
+[dir="rtl"] .mt-stats__item {
+	border-right: 0;
+	border-left: 1px solid var(--line);
+}
+
+[dir="rtl"] .mt-stats__item:last-child {
+	border-left: 0;
+}
+
+[dir="rtl"] .mt-stats__suffix {
+	margin-left: 0;
+	margin-right: 2px;
+}
+
+[dir="rtl"] .mt-quality__grid {
+	border-left: 0;
+	border-right: 1px solid var(--line);
+}
+
+[dir="rtl"] .mt-quality__item {
+	border-right: 0;
+	border-left: 1px solid var(--line);
+}
+
+[dir="rtl"] .mt-values {
+	border-left: 0;
+	border-right: 1px solid var(--line);
+}
+
+[dir="rtl"] .mt-value {
+	border-right: 0;
+	border-left: 1px solid var(--line);
+}
+
+[dir="rtl"] .mt-footer__brand {
+	padding-right: 0;
+	padding-left: clamp(0px, 2vw, 40px);
+}
+
+[dir="rtl"] .mt-page-hero__meta > div {
+	padding: 16px 0 0 clamp(16px, 2.4vw, 36px);
+	margin-right: 0;
+	margin-left: clamp(16px, 2.4vw, 36px);
+	border-right: 0;
+	border-left: 1px solid var(--line);
+}
+
+[dir="rtl"] .mt-page-hero__meta > div:last-child {
+	border-left: 0;
+	margin-left: 0;
+}
+
+[dir="rtl"] .mt-kv dd,
+[dir="rtl"] .mt-specs dd {
+	text-align: left;
+}
+
+[dir="rtl"] .mt-field select {
+	padding-right: 12px;
+	padding-left: 28px;
+	background-position: 12px 18px, 17px 18px;
+}
+
+[dir="rtl"] .mt-form__trap {
+	left: auto;
+	right: -9999px;
+}
+
+[dir="rtl"] .mt-industry__tag {
+	left: auto;
+	right: 0;
+}
+
+[dir="rtl"] .mt-outcomes__grid > div {
+	padding-right: 0;
+	padding-left: clamp(16px, 3vw, 40px);
+	border-right: 0;
+	border-left: 1px solid var(--line);
+}
+
+[dir="rtl"] .mt-outcomes__grid > div:last-child {
+	border-left: 0;
+}
+
+[dir="rtl"] .mt-scrub__dot {
+	left: auto;
+	right: var(--x);
+}
+
+[dir="rtl"] .mt-map__node {
+	left: auto;
+	right: var(--x);
+}
+
+[dir="rtl"] .mt-map__note {
+	right: auto;
+	left: 16px;
+}
+
+[dir="rtl"] .mt-mega__col a:hover {
+	padding-left: 0;
+	padding-right: 4px;
+}
+
+@media (max-width: 900px) {
+	[dir="rtl"] .mt-hero__stat:nth-child(2) {
+		border-left: 0;
+	}
+
+	[dir="rtl"] .mt-stats__item {
+		border-left: 0;
+	}
+
+	[dir="rtl"] .mt-outcomes__grid > div {
+		border-left: 0;
+		border-right: 2px solid var(--accent);
+		padding-left: 0;
+		padding-right: 16px;
 	}
 }

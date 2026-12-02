@@ -13,8 +13,8 @@ $mt_term = get_search_query();
 $mt_total = (int) $wp_query->found_posts;
 
 Montfort_Site::set_meta(
-	'Search: ' . $mt_term,
-	'Search results across products, projects and insights.',
+	'جستجو: ' . $mt_term,
+	'نتایج جستجو در محصولات، پروژه‌ها و مقالات.',
 	mt_img_url( 'control-room' )
 );
 
@@ -23,28 +23,28 @@ $mt_view = 'search';
 ob_start();
 ?>
 
-<section class="mt-page-hero mt-page-hero--compact" data-section="Search">
+<section class="mt-page-hero mt-page-hero--compact" data-section="جستجو">
 	<div class="mt-shell mt-page-hero__inner">
-		<nav class="mt-crumb" aria-label="Breadcrumb">
-			<a href="<?php echo esc_url( home_url( '/' ) ); ?>">Home</a>
+		<nav class="mt-crumb" aria-label="مسیر صفحه">
+			<a href="<?php echo esc_url( home_url( '/' ) ); ?>">خانه</a>
 			<span aria-hidden="true">/</span>
-			<span>Search</span>
+			<span>جستجو</span>
 		</nav>
-		<p class="mt-eyebrow">Search</p>
-		<h1 class="mt-page-hero__title">“<?php echo esc_html( $mt_term ); ?>”</h1>
-		<p class="mt-page-hero__lead"><?php echo esc_html( (string) $mt_total ); ?> result<?php echo 1 === $mt_total ? '' : 's'; ?> across products, projects and insights.</p>
+		<p class="mt-eyebrow">جستجو</p>
+		<h1 class="mt-page-hero__title">«<?php echo esc_html( $mt_term ); ?>»</h1>
+		<p class="mt-page-hero__lead"><?php echo esc_html( (string) $mt_total ); ?> نتیجه در محصولات، پروژه‌ها و مقالات.</p>
 
 		<form class="mt-toolbar__search mt-toolbar__search--wide" method="get" action="<?php echo esc_url( home_url( '/' ) ); ?>">
-			<label class="mt-mono" for="mt-search-page">Refine search</label>
+			<label class="mt-mono" for="mt-search-page">اصلاح جستجو</label>
 			<div class="mt-toolbar__field">
 				<input id="mt-search-page" type="search" name="s" value="<?php echo esc_attr( $mt_term ); ?>">
-				<button class="mt-icon-btn" type="submit" aria-label="Search"><?php echo mt_icon( 'search' ); // phpcs:ignore ?></button>
+				<button class="mt-icon-btn" type="submit" aria-label="جستجو"><?php echo mt_icon( 'search' ); // phpcs:ignore ?></button>
 			</div>
 		</form>
 	</div>
 </section>
 
-<section class="mt-section mt-section--tight" data-section="Results">
+<section class="mt-section mt-section--tight" data-section="نتایج">
 	<div class="mt-shell">
 		<?php if ( $wp_query->have_posts() ) : ?>
 			<ul class="mt-results">
@@ -52,14 +52,14 @@ ob_start();
 				while ( $wp_query->have_posts() ) :
 					$wp_query->the_post();
 					$mt_type = get_post_type();
-					$mt_label = 'Page';
+					$mt_label = 'صفحه';
 					$mt_link  = get_permalink();
 					if ( 'mt_product' === $mt_type ) {
-						$mt_label = 'Product';
+						$mt_label = 'محصول';
 					} elseif ( 'mt_project' === $mt_type ) {
-						$mt_label = 'Project';
+						$mt_label = 'پروژه';
 					} elseif ( 'mt_article' === $mt_type ) {
-						$mt_label = 'Insight';
+						$mt_label = 'مقاله';
 					}
 					?>
 					<li class="mt-result">
@@ -74,8 +74,8 @@ ob_start();
 			</ul>
 
 			<?php
-			$mt_prev = get_previous_posts_link( 'Newer results' );
-			$mt_next = get_next_posts_link( 'Older results' );
+			$mt_prev = get_previous_posts_link( 'نتایج جدیدتر' );
+			$mt_next = get_next_posts_link( 'نتایج قدیمی‌تر' );
 			if ( $mt_prev || $mt_next ) :
 				?>
 				<div class="mt-pagination">
@@ -86,12 +86,12 @@ ob_start();
 
 		<?php else : ?>
 			<div class="mt-empty">
-				<p class="mt-mono">No results</p>
-				<h2>Nothing found for “<?php echo esc_html( $mt_term ); ?>”.</h2>
-				<p>Try a product family, a sector or a technology term — or ask us directly.</p>
+				<p class="mt-mono">بدون نتیجه</p>
+				<h2>چیزی برای «<?php echo esc_html( $mt_term ); ?>» یافت نشد.</h2>
+				<p>یک خانواده محصول، یک بخش صنعتی یا یک اصطلاح فناوری را امتحان کنید — یا مستقیم از ما بپرسید.</p>
 				<div class="mt-empty__actions">
-					<a class="mt-btn" href="<?php echo esc_url( mt_page_url( 'products' ) ); ?>">Browse products</a>
-					<a class="mt-btn mt-btn--ghost" href="<?php echo esc_url( mt_page_url( 'contact' ) ); ?>">Ask an engineer</a>
+					<a class="mt-btn" href="<?php echo esc_url( mt_page_url( 'products' ) ); ?>">مرور محصولات</a>
+					<a class="mt-btn mt-btn--ghost" href="<?php echo esc_url( mt_page_url( 'contact' ) ); ?>">پرسش از مهندس</a>
 				</div>
 			</div>
 		<?php endif; ?>

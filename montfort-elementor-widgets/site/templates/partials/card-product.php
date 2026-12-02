@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 $image   = get_post_meta( $post->ID, '_mt_image', true );
 $image   = $image ? $image : 'turbine-rotor';
 $terms   = get_the_terms( $post->ID, 'mt_product_cat' );
-$cat     = ( $terms && ! is_wp_error( $terms ) ) ? $terms[0]->name : 'Equipment';
+$cat     = ( $terms && ! is_wp_error( $terms ) ) ? $terms[0]->name : 'تجهیزات';
 $specs   = get_post_meta( $post->ID, '_mt_specs', true );
 $variant = isset( $variant ) ? $variant : '';
 $key_spec = is_array( $specs ) ? reset( $specs ) : '';
@@ -34,7 +34,7 @@ $key_label = is_array( $specs ) ? key( $specs ) : '';
 			<p class="mt-mono mt-product-card__spec"><?php echo esc_html( $key_label ); ?>: <?php echo esc_html( $key_spec ); ?></p>
 		<?php endif; ?>
 		<a class="mt-link mt-product-card__link" href="<?php echo esc_url( get_permalink( $post ) ); ?>">
-			View details<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?>
+			مشاهده جزئیات<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?>
 		</a>
 	</div>
 </article>

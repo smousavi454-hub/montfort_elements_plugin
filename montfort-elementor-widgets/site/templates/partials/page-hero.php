@@ -29,8 +29,8 @@ $args = wp_parse_args(
 	<?php endif; ?>
 
 	<div class="mt-shell mt-page-hero__inner">
-		<nav class="mt-crumb" aria-label="Breadcrumb">
-			<a href="<?php echo esc_url( home_url( '/' ) ); ?>">Home</a>
+		<nav class="mt-crumb" aria-label="مسیر صفحه">
+			<a href="<?php echo esc_url( home_url( '/' ) ); ?>">خانه</a>
 			<span aria-hidden="true">/</span>
 			<span><?php echo esc_html( $args['crumb'] ? $args['crumb'] : $args['title'] ); ?></span>
 		</nav>

@@ -8,8 +8,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 Montfort_Site::set_meta(
-	'Contact — engineering, service and sales',
-	'Contact PIONER: request a quote, discuss a service agreement or reach a regional office.',
+	'تماس — مهندسی، خدمات و فروش',
+	'تماس با PIONER: درخواست پیش‌فاکتور، گفتگو درباره قرارداد خدمات یا ارتباط با دفتر منطقه‌ای.',
 	mt_img_url( 'power-substation' )
 );
 
@@ -24,43 +24,43 @@ mt_partial(
 	'page-hero',
 	array(
 		'args' => array(
-			'eyebrow' => 'Contact',
-			'title'   => 'Start with the duty, not the paperwork.',
-			'lead'    => 'Send the operating case, the constraint or the problem. A response comes from an engineer, not a call centre.',
+			'eyebrow' => 'تماس',
+			'title'   => 'با کارکرد شروع کنید، نه با کاغذبازی.',
+			'lead'    => 'شرایط بهره‌برداری، محدودیت یا مسئله را بفرستید. پاسخ از سوی یک مهندس می‌آید، نه یک مرکز تماس.',
 			'image'   => 'power-substation',
-			'crumb'   => 'Contact',
+			'crumb'   => 'تماس',
 			'meta'    => array(
-				'Response' => '1 business day',
-				'Hours'    => $mt_contact['hours'],
-				'Service'  => '24 h emergency line',
+				'پاسخ'   => '۱ روز کاری',
+				'ساعات'  => $mt_contact['hours'],
+				'سرویس'  => 'خط اضطراری ۲۴ ساعته',
 			),
 		),
 	)
 );
 ?>
 
-<section class="mt-section" data-section="Contact form">
+<section class="mt-section" data-section="فرم تماس">
 	<div class="mt-shell mt-form-layout">
 		<div class="mt-form-layout__intro">
-			<p class="mt-eyebrow">Send an inquiry</p>
-			<h2 class="mt-title">Tell us what the equipment has to do.</h2>
-			<p class="mt-body">Useful details: medium, flow, pressure, temperature, site conditions, required delivery and the standard the plant works to. If some are unknown, say so — we will help define them.</p>
+			<p class="mt-eyebrow">ارسال درخواست</p>
+			<h2 class="mt-title">بگویید تجهیز باید چه کاری انجام دهد.</h2>
+			<p class="mt-body">جزئیات مفید: سیال، دبی، فشار، دما، شرایط سایت، زمان تحویل مورد نیاز و استانداردی که کارخانه بر پایه آن کار می‌کند. اگر برخی را نمی‌دانید، بگویید — در تعیین آن‌ها کمک می‌کنیم.</p>
 
 			<dl class="mt-contact-list">
 				<div>
-					<dt class="mt-mono">Phone</dt>
+					<dt class="mt-mono">تلفن</dt>
 					<dd><a href="tel:<?php echo esc_attr( $mt_contact['phone_href'] ); ?>"><?php echo esc_html( $mt_contact['phone'] ); ?></a></dd>
 				</div>
 				<div>
-					<dt class="mt-mono">General</dt>
+					<dt class="mt-mono">عمومی</dt>
 					<dd><a href="mailto:<?php echo esc_attr( $mt_contact['email'] ); ?>"><?php echo esc_html( $mt_contact['email'] ); ?></a></dd>
 				</div>
 				<div>
-					<dt class="mt-mono">Sales</dt>
+					<dt class="mt-mono">فروش</dt>
 					<dd><a href="mailto:<?php echo esc_attr( $mt_contact['sales_email'] ); ?>"><?php echo esc_html( $mt_contact['sales_email'] ); ?></a></dd>
 				</div>
 				<div>
-					<dt class="mt-mono">Head office</dt>
+					<dt class="mt-mono">دفتر مرکزی</dt>
 					<dd><?php echo esc_html( $mt_contact['address'] ); ?></dd>
 				</div>
 			</dl>
@@ -73,8 +73,8 @@ mt_partial(
 				'contact-form',
 				array(
 					'args' => array(
-						'subject' => $mt_service ? 'Service inquiry — ' . $mt_service : '',
-						'type'    => $mt_service ? 'Service & maintenance' : 'General inquiry',
+						'subject' => $mt_service ? 'درخواست خدمات — ' . $mt_service : '',
+						'type'    => $mt_service ? 'خدمات و نگهداری' : 'استعلام عمومی',
 					),
 				)
 			);
@@ -83,14 +83,14 @@ mt_partial(
 	</div>
 </section>
 
-<section class="mt-section mt-section--alt" data-section="Offices">
+<section class="mt-section mt-section--alt" data-section="دفاتر">
 	<div class="mt-shell">
 		<?php
 		mt_section_head(
 			array(
 				'index' => '02',
-				'label' => 'Offices & representatives',
-				'title' => 'Four hubs, one engineering standard.',
+				'label' => 'دفاتر و نمایندگان',
+				'title' => 'چهار هاب، یک استاندارد مهندسی.',
 			)
 		);
 		?>
@@ -111,24 +111,24 @@ mt_partial(
 	</div>
 </section>
 
-<section class="mt-section" data-section="Location">
+<section class="mt-section" data-section="موقعیت">
 	<div class="mt-shell">
 		<?php
 		mt_section_head(
 			array(
-				'label' => 'Head office',
-				'title' => 'Yekaterinburg, Russia.',
+				'label' => 'دفتر مرکزی',
+				'title' => 'یکاترینبورگ، روسیه.',
 			)
 		);
 		?>
-		<div class="mt-map" role="img" aria-label="Schematic map showing head office and regional hubs">
+		<div class="mt-map" role="img" aria-label="نقشه شماتیک دفتر مرکزی و هاب‌های منطقه‌ای">
 			<div class="mt-map__grid" aria-hidden="true"></div>
 			<?php
 			$mt_nodes = array(
-				array( 'Yekaterinburg', '56.8° N', '34%', '38%', true ),
-				array( 'Moscow', '55.7° N', '22%', '46%', false ),
-				array( 'Minsk', '53.9° N', '15%', '52%', false ),
-				array( 'Almaty', '43.2° N', '58%', '62%', false ),
+				array( 'یکاترینبورگ', '56.8° N', '34%', '38%', true ),
+				array( 'مسکو', '55.7° N', '22%', '46%', false ),
+				array( 'مینسک', '53.9° N', '15%', '52%', false ),
+				array( 'آلماتی', '43.2° N', '58%', '62%', false ),
 			);
 			foreach ( $mt_nodes as $node ) :
 				?>
@@ -138,7 +138,7 @@ mt_partial(
 					<small class="mt-mono"><?php echo esc_html( $node[1] ); ?></small>
 				</span>
 			<?php endforeach; ?>
-			<p class="mt-mono mt-map__note">Map placeholder — replace with an interactive map embed.</p>
+			<p class="mt-mono mt-map__note">نقشه جای‌نگهدار — با نقشه تعاملی جایگزین شود.</p>
 		</div>
 	</div>
 </section>

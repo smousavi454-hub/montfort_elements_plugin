@@ -18,8 +18,8 @@ return array(
 	 * ------------------------------------------------------------------ */
 	'brand' => array(
 		'name'      => 'PIONER',            // EDIT: wordmark
-		'legal'     => 'PIONER Industrial Engineering',
-		'descriptor' => 'Power machinery & energy systems',
+		'legal'     => 'پایونیر مهندسی صنعتی',
+		'descriptor' => 'ماشین‌آلات قدرت و سیستم‌های انرژی',
 		'founded'   => '1997',
 	),
 
@@ -31,9 +31,9 @@ return array(
 		'phone_href'   => '+78001205250',
 		'email'        => 'hello@pioner-industrial.com',
 		'sales_email'  => 'sales@pioner-industrial.com',
-		'address'      => '620014, Yekaterinburg, Boris Yeltsin St. 1',
-		'country'      => 'Russia',
-		'hours'        => 'Mon–Fri, 08:00–19:00 (GMT+5)',
+		'address'      => '620014، یکاترینبورگ، خیابان بوریس یلتسین، پلاک ۱',
+		'country'      => 'روسیه',
+		'hours'        => 'دوشنبه تا جمعه، ۰۸:۰۰ تا ۱۹:۰۰ (GMT+5)',
 	),
 
 	/* ---------------------------------------------------------------------
@@ -41,33 +41,33 @@ return array(
 	 * ------------------------------------------------------------------ */
 	'offices' => array(
 		array(
-			'city'    => 'Yekaterinburg',
-			'role'    => 'Headquarters & production',
-			'address' => '620014, Boris Yeltsin St. 1',
+			'city'    => 'یکاترینبورگ',
+			'role'    => 'ستاد مرکزی و تولید',
+			'address' => '620014، خیابان بوریس یلتسین، پلاک ۱',
 			'phone'   => '+7 800 120-52-50',
 			'email'   => 'ekb@pioner-industrial.com',
 			'coords'  => '56.8389° N, 60.6057° E',
 		),
 		array(
-			'city'    => 'Moscow',
-			'role'    => 'Engineering & sales',
-			'address' => 'Presnenskaya Emb. 12',
+			'city'    => 'مسکو',
+			'role'    => 'مهندسی و فروش',
+			'address' => 'خیابان پرسننسکایا، پلاک ۱۲',
 			'phone'   => '+7 495 120-52-50',
 			'email'   => 'moscow@pioner-industrial.com',
 			'coords'  => '55.7558° N, 37.6173° E',
 		),
 		array(
-			'city'    => 'Almaty',
-			'role'    => 'Regional representation',
-			'address' => 'Dostyk Ave. 210',
+			'city'    => 'آلماتی',
+			'role'    => 'نمایندگی منطقه‌ای',
+			'address' => 'خیابان دوستیک، پلاک ۲۱۰',
 			'phone'   => '+7 727 350-52-50',
 			'email'   => 'almaty@pioner-industrial.com',
 			'coords'  => '43.2380° N, 76.8829° E',
 		),
 		array(
-			'city'    => 'Minsk',
-			'role'    => 'Service & support',
-			'address' => 'Pobediteley Ave. 7A',
+			'city'    => 'مینسک',
+			'role'    => 'خدمات و پشتیبانی',
+			'address' => 'خیابان پوبدیتلی، پلاک ۷A',
 			'phone'   => '+375 17 350-52-50',
 			'email'   => 'minsk@pioner-industrial.com',
 			'coords'  => '53.9006° N, 27.5590° E',
@@ -79,116 +79,116 @@ return array(
 	 * ------------------------------------------------------------------ */
 	'nav' => array(
 		array(
-			'label' => 'Products',
+			'label' => 'محصولات',
 			'slug'  => 'products',
 			'mega'  => array(
-				'eyebrow' => 'Product lines',
+				'eyebrow' => 'خطوط تولید',
 				'columns' => array(
 					array(
-						'title' => 'Rotating equipment',
+						'title' => 'ماشین‌آلات دوار',
 						'items' => array(
-							array( 'Gas & steam turbines', 'products/?category=gas-steam-turbines' ),
-							array( 'Industrial compressors', 'products/?category=industrial-compressors' ),
-							array( 'Pumps & fluid systems', 'products/?category=pumps-fluid-systems' ),
+							array( 'توربین‌های گازی و بخار', 'products/?category=gas-steam-turbines' ),
+							array( 'کمپرسورهای صنعتی', 'products/?category=industrial-compressors' ),
+							array( 'پمپ‌ها و سیستم‌های سیال', 'products/?category=pumps-fluid-systems' ),
 						),
 					),
 					array(
-						'title' => 'Systems',
+						'title' => 'سیستم‌ها',
 						'items' => array(
-							array( 'Power generation equipment', 'products/?category=power-generation' ),
-							array( 'Industrial engineering', 'products/?category=industrial-engineering' ),
-							array( 'Automation & digital', 'products/?category=automation-digital' ),
+							array( 'تجهیزات تولید برق', 'products/?category=power-generation' ),
+							array( 'مهندسی صنعتی', 'products/?category=industrial-engineering' ),
+							array( 'اتوماسیون و دیجیتال', 'products/?category=automation-digital' ),
 						),
 					),
 				),
 				'feature' => array(
-					'eyebrow' => 'Flagship',
-					'title'   => 'GT-250 gas turbine package',
-					'text'    => '25–250 MW packaged generating set, factory-tested and delivered as a single module.',
+					'eyebrow' => 'شاخص',
+					'title'   => 'پکیج توربین گازی GT-250',
+					'text'    => 'ست تولید برق 25 تا 250 مگاواتی، آزمون‌شده در کارخانه و تحویل به‌صورت یک ماژول واحد.',
 					'image'   => 'turbine-rotor',
 					'url'     => 'product/gt-250-gas-turbine-package',
 				),
 			),
 		),
 		array(
-			'label' => 'Industries',
+			'label' => 'صنایع',
 			'slug'  => 'industries',
 			'mega'  => array(
-				'eyebrow' => 'Sectors we serve',
+				'eyebrow' => 'بخش‌هایی که به آن‌ها خدمت می‌کنیم',
 				'columns' => array(
 					array(
-						'title' => 'Energy',
+						'title' => 'انرژی',
 						'items' => array(
-							array( 'Oil & gas', 'industries/#oil-gas' ),
-							array( 'Power generation', 'industries/#power-generation' ),
-							array( 'Renewable energy', 'industries/#renewable-energy' ),
+							array( 'نفت و گاز', 'industries/#oil-gas' ),
+							array( 'تولید برق', 'industries/#power-generation' ),
+							array( 'انرژی تجدیدپذیر', 'industries/#renewable-energy' ),
 						),
 					),
 					array(
-						'title' => 'Process & heavy',
+						'title' => 'فرآیندی و سنگین',
 						'items' => array(
-							array( 'Petrochemical', 'industries/#petrochemical' ),
-							array( 'Heavy industry', 'industries/#heavy-industry' ),
-							array( 'Water & wastewater', 'industries/#water-wastewater' ),
+							array( 'پتروشیمی', 'industries/#petrochemical' ),
+							array( 'صنایع سنگین', 'industries/#heavy-industry' ),
+							array( 'آب و فاضلاب', 'industries/#water-wastewater' ),
 						),
 					),
 				),
 			),
 		),
 		array(
-			'label' => 'Services',
+			'label' => 'خدمات',
 			'slug'  => 'services',
 			'mega'  => array(
-				'eyebrow' => 'Lifecycle services',
+				'eyebrow' => 'خدمات چرخه عمر',
 				'columns' => array(
 					array(
-						'title' => 'Deliver',
+						'title' => 'اجرا',
 						'items' => array(
-							array( 'Engineering & design', 'services/#engineering-design' ),
-							array( 'Manufacturing', 'services/#manufacturing-fabrication' ),
-							array( 'Installation & commissioning', 'services/#installation-commissioning' ),
+							array( 'مهندسی و طراحی', 'services/#engineering-design' ),
+							array( 'ساخت و تولید', 'services/#manufacturing-fabrication' ),
+							array( 'نصب و راه‌اندازی', 'services/#installation-commissioning' ),
 						),
 					),
 					array(
-						'title' => 'Operate',
+						'title' => 'بهره‌برداری',
 						'items' => array(
-							array( 'Maintenance & service', 'services/#maintenance-service' ),
-							array( 'Inspection & diagnostics', 'services/#inspection-diagnostics' ),
-							array( 'Automation & digital', 'services/#automation-digital' ),
+							array( 'نگهداری و سرویس', 'services/#maintenance-service' ),
+							array( 'بازرسی و عیب‌یابی', 'services/#inspection-diagnostics' ),
+							array( 'اتوماسیون و دیجیتال', 'services/#automation-digital' ),
 						),
 					),
 				),
 			),
 		),
-		array( 'label' => 'Projects', 'slug' => 'projects' ),
-		array( 'label' => 'Technology', 'slug' => 'technology' ),
-		array( 'label' => 'About', 'slug' => 'about' ),
-		array( 'label' => 'News', 'slug' => 'news' ),
+		array( 'label' => 'پروژه‌ها', 'slug' => 'projects' ),
+		array( 'label' => 'فناوری', 'slug' => 'technology' ),
+		array( 'label' => 'درباره ما', 'slug' => 'about' ),
+		array( 'label' => 'اخبار', 'slug' => 'news' ),
 	),
 
 	/* ---------------------------------------------------------------------
 	 * Statistics — demo placeholders, edit to the real figures.
 	 * ------------------------------------------------------------------ */
 	'stats' => array(
-		array( 'value' => 28,     'suffix' => '',   'label' => 'Years of engineering' ),
-		array( 'value' => 400,    'suffix' => '+',  'label' => 'Projects delivered' ),
-		array( 'value' => 24,     'suffix' => 'k', 'label' => 'm² of production floor' ),
-		array( 'value' => 42,     'suffix' => '',   'label' => 'Countries served' ),
-		array( 'value' => 310,    'suffix' => '+',  'label' => 'Engineering specialists' ),
+		array( 'value' => 28,     'suffix' => '',   'label' => 'سال تجربه مهندسی' ),
+		array( 'value' => 400,    'suffix' => '+',  'label' => 'پروژه تحویل‌شده' ),
+		array( 'value' => 24,     'suffix' => 'k', 'label' => 'مترمربع سالن تولید' ),
+		array( 'value' => 42,     'suffix' => '',   'label' => 'کشور تحت پوشش' ),
+		array( 'value' => 310,    'suffix' => '+',  'label' => 'متخصص مهندسی' ),
 	),
 
 	/* ---------------------------------------------------------------------
 	 * Engineering capabilities (homepage + about).
 	 * ------------------------------------------------------------------ */
 	'capabilities' => array(
-		array( 'Mechanical Engineering', 'Load analysis, rotordynamics and mechanical design for high-duty machines.', 'gauge' ),
-		array( 'Turbine Engineering', 'Aerodynamic and thermal design of gas and steam turbine flow paths.', 'turbine' ),
-		array( 'Equipment Manufacturing', 'In-house machining, fabrication, assembly and factory acceptance testing.', 'factory' ),
-		array( 'Industrial Maintenance', 'Planned outages, field service and long-term service agreements.', 'wrench' ),
-		array( 'Process Engineering', 'Heat and mass balance, piping and system integration for process plants.', 'flow' ),
-		array( 'Technical Inspection', 'Non-destructive testing, condition assessment and remaining-life studies.', 'shield' ),
-		array( 'Quality Assurance', 'Documented quality gates from incoming material to final dispatch.', 'check' ),
-		array( 'Industrial Automation', 'Control systems, instrumentation and plant-wide data acquisition.', 'chip' ),
+		array( 'مهندسی مکانیک', 'تحلیل بار، دینامیک روتور و طراحی مکانیکی ماشین‌های با بار سنگین.', 'gauge' ),
+		array( 'مهندسی توربین', 'طراحی آیرودینامیکی و حرارتی مسیر جریان توربین‌های گازی و بخار.', 'turbine' ),
+		array( 'ساخت تجهیزات', 'ماشین‌کاری، ساخت، مونتاژ و آزمون پذیرش کارخانه در مجموعه خودمان.', 'factory' ),
+		array( 'نگهداری صنعتی', 'توقف‌های برنامه‌ریزی‌شده، خدمات میدانی و قراردادهای بلندمدت سرویس.', 'wrench' ),
+		array( 'مهندسی فرآیند', 'موازنه حرارتی و جرمی، لوله‌کشی و یکپارچه‌سازی سیستم‌های فرآیندی.', 'flow' ),
+		array( 'بازرسی فنی', 'آزمون‌های غیرمخرب، ارزیابی وضعیت و مطالعات عمر باقیمانده.', 'shield' ),
+		array( 'تضمین کیفیت', 'دروازه‌های کیفی مستند از ورود مواد تا ارسال نهایی.', 'check' ),
+		array( 'اتوماسیون صنعتی', 'سیستم‌های کنترل، ابزار دقیق و جمع‌آوری داده در سطح کارخانه.', 'chip' ),
 	),
 
 	/* ---------------------------------------------------------------------
@@ -197,45 +197,45 @@ return array(
 	'technology' => array(
 		array(
 			'key'   => 'digital-twin',
-			'title' => 'Digital Twin',
-			'text'  => 'A calibrated model of every delivered machine, fed with operating data so behaviour can be predicted instead of discovered.',
+			'title' => 'دوقلوی دیجیتال',
+			'text'  => 'مدل کالیبره‌شده هر ماشین تحویل‌شده، متصل به داده‌های بهره‌برداری تا رفتار ماشین پیش‌بینی شود، نه کشف.',
 			'image' => 'data-center',
-			'metrics' => array( 'Model fidelity ±2.5%', 'Live sensor channels 480', 'Update interval 1 s' ),
+			'metrics' => array( 'دقت مدل ±2.5%', 'کانال‌های فعال سنسور 480', 'فاصله به‌روزرسانی 1 ثانیه' ),
 		),
 		array(
 			'key'   => 'simulation',
-			'title' => 'Engineering Simulation',
-			'text'  => 'CFD and FEA studies validate aerodynamic efficiency, thermal load and mechanical stress before a single part is cut.',
+			'title' => 'شبیه‌سازی مهندسی',
+			'text'  => 'مطالعات CFD و FEA بازده آیرودینامیکی، بار حرارتی و تنش مکانیکی را پیش از برش نخستین قطعه تأیید می‌کنند.',
 			'image' => 'turbine-rotor',
-			'metrics' => array( 'CFD meshes 120 M cells', 'FEA load cases 64', 'Design iterations 9' ),
+			'metrics' => array( 'مش‌های CFD 120 میلیون سلول', 'حالت‌های بار FEA 64', 'دورهای طراحی 9' ),
 		),
 		array(
 			'key'   => 'predictive-maintenance',
-			'title' => 'Predictive Maintenance',
-			'text'  => 'Vibration, temperature and efficiency trends are scored continuously, turning unplanned stops into scheduled interventions.',
+			'title' => 'نگهداری پیش‌بینانه',
+			'text'  => 'روند ارتعاش، دما و بازده پیوسته امتیازدهی می‌شود و توقف‌های برنامه‌ریزی‌نشده به مداخله‌های زمان‌بندی‌شده تبدیل می‌شوند.',
 			'image' => 'control-room',
-			'metrics' => array( 'Lead time 21 days', 'Downtime avoided 38%', 'Alarm precision 94%' ),
+			'metrics' => array( 'زمان پیش‌هشدار 21 روز', 'کاهش توقف 38%', 'دقت هشدار 94%' ),
 		),
 		array(
 			'key'   => 'smart-manufacturing',
-			'title' => 'Smart Manufacturing',
-			'text'  => 'Machine-level production data links every rotor, blade and casing to its material certificate and test record.',
+			'title' => 'تولید هوشمند',
+			'text'  => 'داده تولید در سطح ماشین، هر روتور، پره و پوسته را به گواهی مواد و سابقه آزمون آن متصل می‌کند.',
 			'image' => 'turbine-hall',
-			'metrics' => array( 'Tracked components 100%', 'Traceability digital', 'Rework −22%' ),
+			'metrics' => array( 'قطعات ردیابی‌شده 100%', 'ردیابی دیجیتال', 'دوباره‌کاری −22%' ),
 		),
 		array(
 			'key'   => 'industrial-iot',
-			'title' => 'Industrial IoT',
-			'text'  => 'Secure edge gateways stream plant data to a common platform, on client infrastructure or in a private cloud.',
+			'title' => 'اینترنت اشیای صنعتی',
+			'text'  => 'گیت‌وی‌های لبه امن، داده کارخانه را به یک پلتفرم مشترک می‌فرستند؛ روی زیرساخت مشتری یا ابر خصوصی.',
 			'image' => 'substation',
-			'metrics' => array( 'Edge gateways 1 200', 'Data retention 10 years', 'Latency < 400 ms' ),
+			'metrics' => array( 'گیت‌وی لبه 1200', 'نگهداری داده 10 سال', 'تأخیر < 400 میلی‌ثانیه' ),
 		),
 		array(
 			'key'   => 'monitoring',
-			'title' => 'Advanced Monitoring',
-			'text'  => 'A single operations view for fleets spread across sites, with efficiency benchmarking and maintenance forecasting.',
+			'title' => 'پایش پیشرفته',
+			'text'  => 'یک نمای عملیاتی واحد برای ناوگان‌های پراکنده در چند سایت، با سنجش بازده و پیش‌بینی نگهداری.',
 			'image' => 'refinery-night',
-			'metrics' => array( 'Assets monitored 1 400', 'Sites 36', 'Reporting automated' ),
+			'metrics' => array( 'دارایی‌های پایش‌شده 1400', 'سایت‌ها 36', 'گزارش‌گیری خودکار' ),
 		),
 	),
 
@@ -243,55 +243,55 @@ return array(
 	 * Quality & sustainability.
 	 * ------------------------------------------------------------------ */
 	'quality' => array(
-		array( 'Quality management', 'ISO 9001:2015 certified processes with documented inspection and test plans for every order.', 'check' ),
-		array( 'Engineering standards', 'Equipment designed and verified against IEC, API and ASME reference standards.', 'gauge' ),
-		array( 'Safety', 'Occupational safety management aligned with ISO 45001 principles across all sites.', 'shield' ),
-		array( 'Environmental responsibility', 'Waste, emissions and material recovery tracked against ISO 14001 practices.', 'leaf' ),
-		array( 'Energy efficiency', 'Every retrofit is measured on efficiency gain, not only on restored availability.', 'bolt' ),
-		array( 'Sustainable industry', 'Longer equipment life, remanufacturing and lower lifecycle emissions by design.', 'globe' ),
+		array( 'مدیریت کیفیت', 'فرآیندهای گواهی‌شده ISO 9001:2015 با برنامه بازرسی و آزمون مستند برای هر سفارش.', 'check' ),
+		array( 'استانداردهای مهندسی', 'طراحی و صحه‌گذاری تجهیزات بر پایه استانداردهای IEC، API و ASME.', 'gauge' ),
+		array( 'ایمنی', 'مدیریت ایمنی شغلی هم‌راستا با اصول ISO 45001 در تمام سایت‌ها.', 'shield' ),
+		array( 'مسئولیت زیست‌محیطی', 'پایش پسماند، انتشار و بازیافت مواد بر پایه رویه‌های ISO 14001.', 'leaf' ),
+		array( 'بازده انرژی', 'هر بازسازی بر اساس افزایش بازده سنجیده می‌شود، نه فقط بازگرداندن دسترس‌پذیری.', 'bolt' ),
+		array( 'صنعت پایدار', 'عمر طولانی‌تر تجهیزات، بازتولید و انتشار چرخه عمر کمتر از مرحله طراحی.', 'globe' ),
 	),
 
 	/* ---------------------------------------------------------------------
 	 * Company values.
 	 * ------------------------------------------------------------------ */
 	'values' => array(
-		array( 'Engineering first', 'Decisions are made on data, calculations and test evidence — not on convenience.' ),
-		array( 'Long-term reliability', 'A machine is judged over its service life, not at commissioning.' ),
-		array( 'Transparent delivery', 'Scope, schedule and risks are stated plainly, and the first time we is a	' ),
-		array( 'Responsibility', 'Every commitment is measured against a documented result.' ),
+		array( 'مهندسی در اولویت', 'تصمیم‌ها بر پایه داده، محاسبه و شواهد آزمون گرفته می‌شوند، نه راحتی.' ),
+		array( 'قابلیت اطمینان بلندمدت', 'یک ماشین در طول عمر خدمت خود ارزیابی می‌شود، نه در روز راه‌اندازی.' ),
+		array( 'اجرای شفاف', 'دامنه کار، برنامه زمانی و ریسک‌ها صریح بیان می‌شوند و هر تعهد با نتیجه مستند سنجیده می‌شود.' ),
+		array( 'مسئولیت‌پذیری', 'هر تعهد در برابر یک نتیجه مستند اندازه‌گیری می‌شود.' ),
 	),
 
 	/* ---------------------------------------------------------------------
 	 * Company history.
 	 * ------------------------------------------------------------------ */
 	'history' => array(
-		array( '1997', 'Founded as a machine repair workshop in Yekaterinburg.' ),
-		array( '2004', 'First in-house steam turbine overhaul and rotor balancing line.' ),
-		array( '2011', 'Production facility expanded to 24,000 m² with CNC machining.' ),
-		array( '2016', 'Digital engineering group formed; CFD and FEA in every project.' ),
-		array( '2021', 'First digital twin delivered with a 180 MW combined-cycle unit.' ),
-		array( '2024', 'Service network reaches 42 countries with four regional hubs.' ),
+		array( '1997', 'تأسیس به‌عنوان کارگاه تعمیر ماشین‌آلات در یکاترینبورگ.' ),
+		array( '2004', 'نخستین خط داخلی بازسازی توربین بخار و بالانس روتور.' ),
+		array( '2011', 'توسعه سالن تولید به 24,000 مترمربع با ماشین‌کاری CNC.' ),
+		array( '2016', 'تشکیل گروه مهندسی دیجیتال؛ CFD و FEA در هر پروژه.' ),
+		array( '2021', 'تحویل نخستین دوقلوی دیجیتال همراه یک واحد سیکل ترکیبی 180 مگاواتی.' ),
+		array( '2024', 'گسترش شبکه خدمات به 42 کشور با چهار هاب منطقه‌ای.' ),
 	),
 
 	/* ---------------------------------------------------------------------
 	 * Standards applied in design.
 	 * ------------------------------------------------------------------ */
 	'standards' => array(
-		array( 'ISO 9001:2015', 'Quality management system' ),
-		array( 'ISO 14001', 'Environmental management principles' ),
-		array( 'ISO 45001', 'Occupational health & safety principles' ),
-		array( 'API 617 / 610', 'Rotating equipment design practice' ),
-		array( 'ASME VIII', 'Pressure vessel design practice' ),
-		array( 'IEC 60034', 'Rotating electrical machines' ),
+		array( 'ISO 9001:2015', 'سیستم مدیریت کیفیت' ),
+		array( 'ISO 14001', 'اصول مدیریت زیست‌محیطی' ),
+		array( 'ISO 45001', 'اصول بهداشت و ایمنی شغلی' ),
+		array( 'API 617 / 610', 'رویه طراحی ماشین‌آلات دوار' ),
+		array( 'ASME VIII', 'رویه طراحی مخازن تحت فشار' ),
+		array( 'IEC 60034', 'ماشین‌های الکتریکی دوار' ),
 	),
 
 	/* ---------------------------------------------------------------------
 	 * Leadership roles (names and biographies to be added by the company).
 	 * ------------------------------------------------------------------ */
 	'leadership' => array(
-		array( 'Chief Executive Officer', 'Sets the company strategy and answers for delivery across every contract.' ),
-		array( 'Chief Engineering Officer', 'Owns technical integrity, design review and engineering standards.' ),
-		array( 'Director of Manufacturing', 'Runs the production floor, quality gates and factory acceptance testing.' ),
-		array( 'Director of Service', 'Leads field service, long-term agreements and fleet monitoring.' ),
+		array( 'مدیرعامل', 'راهبرد شرکت را تعیین می‌کند و پاسخگوی اجرای تمام قراردادهاست.' ),
+		array( 'مدیر ارشد مهندسی', 'مسئول یکپارچگی فنی، بازبینی طراحی و استانداردهای مهندسی.' ),
+		array( 'مدیر تولید', 'سالن تولید، دروازه‌های کیفی و آزمون پذیرش کارخانه را اداره می‌کند.' ),
+		array( 'مدیر خدمات', 'رهبری خدمات میدانی، قراردادهای بلندمدت و پایش ناوگان.' ),
 	),
 );

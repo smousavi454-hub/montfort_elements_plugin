@@ -1,0 +1,90 @@
+/* ==========================================================================
+   Product datasheet — print view.
+   `?datasheet=1` strips the site chrome and lets the browser print/save a PDF
+   with the Persian text intact.
+   ========================================================================== */
+
+body.mt-datasheet {
+	background: #ffffff;
+	color: #101820;
+}
+
+body.mt-datasheet .mt-header,
+body.mt-datasheet .mt-drawer,
+body.mt-datasheet .mt-search,
+body.mt-datasheet .mt-footer,
+body.mt-datasheet .mt-statusbar,
+body.mt-datasheet .mt-hero__scroll,
+body.mt-datasheet .mt-main > section:nth-of-type(n + 3) {
+	display: none !important;
+}
+
+body.mt-datasheet .mt-main {
+	padding-top: 0;
+}
+
+body.mt-datasheet .mt-page-hero {
+	min-height: 0;
+	background: #ffffff;
+	color: #101820;
+	padding-block: 32px 8px;
+}
+
+body.mt-datasheet .mt-page-hero__media,
+body.mt-datasheet .mt-page-hero__lead {
+	display: none;
+}
+
+body.mt-datasheet .mt-page-hero__title,
+body.mt-datasheet .mt-crumb,
+body.mt-datasheet .mt-eyebrow,
+body.mt-datasheet .mt-title,
+body.mt-datasheet .mt-lead,
+body.mt-datasheet .mt-body,
+body.mt-datasheet .mt-prose,
+body.mt-datasheet .mt-specs dt,
+body.mt-datasheet .mt-specs dd,
+body.mt-datasheet .mt-checklist {
+	color: #101820;
+}
+
+body.mt-datasheet .mt-page-hero__meta {
+	border-top-color: rgba(16, 24, 32, 0.16);
+}
+
+body.mt-datasheet .mt-page-hero__meta > div {
+	border-color: rgba(16, 24, 32, 0.16);
+}
+
+body.mt-datasheet .mt-card {
+	background: #f5f7f9;
+	border-color: rgba(16, 24, 32, 0.14);
+}
+
+body.mt-datasheet .mt-card--accent {
+	background: #eef3fb;
+}
+
+body.mt-datasheet .mt-card--accent .mt-btn {
+	display: none;
+}
+
+body.mt-datasheet .mt-download {
+	border-color: rgba(16, 24, 32, 0.14);
+}
+
+body.mt-datasheet .mt-scan {
+	display: none;
+}
+
+@page {
+	margin: 14mm;
+}
+
+@media print {
+	body.mt-datasheet .mt-card,
+	body.mt-datasheet .mt-prose,
+	body.mt-datasheet .mt-product__features {
+		break-inside: avoid;
+	}
+}

@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 $mt_view = isset( $mt_view ) ? $mt_view : 'home';
 ?><!DOCTYPE html>
-<html <?php language_attributes(); ?>>
+<html lang="fa" dir="rtl">
 <head>
 	<meta charset="<?php bloginfo( 'charset' ); ?>">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,7 +22,7 @@ $mt_view = isset( $mt_view ) ? $mt_view : 'home';
 </head>
 <body <?php body_class( 'mt-view-' . $mt_view ); ?>>
 <?php wp_body_open(); ?>
-<a class="mt-skip" href="#main">Skip to content</a>
+<a class="mt-skip" href="#main">پرش به محتوای اصلی</a>
 
 <?php mt_partial( 'header' ); ?>
 

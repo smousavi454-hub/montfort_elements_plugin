@@ -31,23 +31,23 @@ $mt_view = 'article';
 ob_start();
 ?>
 
-<article class="mt-article" data-section="Article">
+<article class="mt-article" data-section="مقاله">
 	<header class="mt-article__head">
 		<div class="mt-shell mt-article__head-inner">
-			<nav class="mt-crumb" aria-label="Breadcrumb">
-				<a href="<?php echo esc_url( home_url( '/' ) ); ?>">Home</a>
+			<nav class="mt-crumb" aria-label="مسیر صفحه">
+				<a href="<?php echo esc_url( home_url( '/' ) ); ?>">خانه</a>
 				<span aria-hidden="true">/</span>
-				<a href="<?php echo esc_url( mt_page_url( 'news' ) ); ?>">Insights</a>
+				<a href="<?php echo esc_url( mt_page_url( 'news' ) ); ?>">مقالات</a>
 				<span aria-hidden="true">/</span>
-				<span><?php echo esc_html( $mt_topic ? $mt_topic->name : 'Article' ); ?></span>
+				<span><?php echo esc_html( $mt_topic ? $mt_topic->name : 'مقاله' ); ?></span>
 			</nav>
 
 			<p class="mt-mono mt-article__meta">
 				<span><?php echo esc_html( mt_date( $mt_post ) ); ?></span>
 				<span aria-hidden="true">/</span>
-				<span><?php echo esc_html( $mt_topic ? $mt_topic->name : 'Insight' ); ?></span>
+				<span><?php echo esc_html( $mt_topic ? $mt_topic->name : 'مقاله' ); ?></span>
 				<span aria-hidden="true">/</span>
-				<span>Engineering team</span>
+				<span>تیم مهندسی</span>
 			</p>
 
 			<h1 class="mt-article__title"><?php echo esc_html( $mt_post->post_title ); ?></h1>
@@ -66,11 +66,11 @@ ob_start();
 
 		<aside class="mt-article__aside">
 			<div class="mt-card">
-				<p class="mt-eyebrow">About this note</p>
-				<p class="mt-body">Written by the engineering team from project records and operating data. Figures refer to the specific machines described, not to a product family.</p>
-				<a class="mt-link" href="<?php echo esc_url( mt_page_url( 'news' ) ); ?>">All insights<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
+				<p class="mt-eyebrow">درباره این یادداشت</p>
+				<p class="mt-body">نوشته تیم مهندسی بر پایه سوابق پروژه و داده بهره‌برداری. ارقام به همان ماشین‌های توصیف‌شده اشاره دارد، نه به یک خانواده محصول.</p>
+				<a class="mt-link" href="<?php echo esc_url( mt_page_url( 'news' ) ); ?>">همه مقالات<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
 			</div>
-			<a class="mt-btn mt-btn--block" href="<?php echo esc_url( mt_page_url( 'contact' ) ); ?>">Discuss this topic<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
+			<a class="mt-btn mt-btn--block" href="<?php echo esc_url( mt_page_url( 'contact' ) ); ?>">گفتگو درباره این موضوع<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
 		</aside>
 	</div>
 </article>
@@ -89,15 +89,15 @@ $mt_related = mt_posts(
 
 if ( $mt_related->have_posts() ) :
 	?>
-	<section class="mt-section mt-section--alt" data-section="More insights">
+	<section class="mt-section mt-section--alt" data-section="مقالات بیشتر">
 		<div class="mt-shell">
 			<?php
 			mt_section_head(
 				array(
-					'label'      => 'Keep reading',
-					'title'      => 'Related notes.',
+					'label'      => 'ادامه مطالعه',
+					'title'      => 'یادداشت‌های مرتبط.',
 					'link'       => mt_page_url( 'news' ),
-					'link_label' => 'All insights',
+					'link_label' => 'همه مقالات',
 				)
 			);
 			?>

@@ -8,8 +8,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 Montfort_Site::set_meta(
-	'Industries — oil and gas, power, petrochemical, renewables and heavy industry',
-	'The sectors served by PIONER equipment and engineering: oil and gas, petrochemical, power generation, renewables, manufacturing, heavy industry and water.',
+	'صنایع — نفت و گاز، برق، پتروشیمی، تجدیدپذیر و صنایع سنگین',
+	'بخش‌هایی که تجهیزات و مهندسی PIONER به آن‌ها خدمت می‌کند: نفت و گاز، پتروشیمی، تولید برق، تجدیدپذیر، صنایع تولیدی، صنایع سنگین و آب.',
 	mt_img_url( 'refinery-night' )
 );
 
@@ -23,24 +23,24 @@ mt_partial(
 	'page-hero',
 	array(
 		'args' => array(
-			'eyebrow' => 'Sectors',
-			'title'   => 'Where the equipment has to keep running.',
-			'lead'    => 'Seven sectors, each with its own definition of failure. The engineering scope changes accordingly — the accountability does not.',
+			'eyebrow' => 'بخش‌ها',
+			'title'   => 'آنجا که تجهیزات باید در حال کار بمانند.',
+			'lead'    => 'هفت بخش، هر یک با تعریف خودش از خرابی. دامنه مهندسی متناسب تغییر می‌کند — پاسخگویی نه.',
 			'image'   => 'refinery-night',
-			'crumb'   => 'Industries',
+			'crumb'   => 'صنایع',
 			'meta'    => array(
-				'Sectors'  => '7',
-				'Countries'=> '42',
-				'Duty'     => 'Continuous / cycling',
+				'بخش‌ها'   => '7',
+				'کشورها'   => '42',
+				'نوع کار'  => 'پیوسته / سیکلی',
 			),
 		),
 	)
 );
 ?>
 
-<section class="mt-section mt-section--tight" data-section="Sectors">
+<section class="mt-section mt-section--tight" data-section="بخش‌ها">
 	<div class="mt-shell">
-		<nav class="mt-chips" aria-label="Jump to sector">
+		<nav class="mt-chips" aria-label="پرش به بخش">
 			<?php
 			if ( $mt_industries->have_posts() ) :
 				while ( $mt_industries->have_posts() ) :
@@ -69,7 +69,7 @@ mt_partial(
 					<article class="mt-industry<?php echo 0 === $mt_i % 2 ? ' mt-industry--flip' : ''; ?>" id="<?php echo esc_attr( $mt_ind->post_name ); ?>">
 						<figure class="mt-industry__media">
 							<?php echo mt_img( $mt_image ? $mt_image : 'refinery-night', $mt_ind->post_title, array( 'sizes' => '(max-width: 900px) 100vw, 50vw' ) ); // phpcs:ignore ?>
-							<span class="mt-mono mt-industry__tag"><?php echo esc_html( str_pad( (string) $mt_i, 2, '0', STR_PAD_LEFT ) ); ?> / Sector</span>
+							<span class="mt-mono mt-industry__tag"><?php echo esc_html( str_pad( (string) $mt_i, 2, '0', STR_PAD_LEFT ) ); ?> / بخش</span>
 						</figure>
 						<div class="mt-industry__body">
 							<h2 class="mt-title mt-title--sm"><?php echo esc_html( $mt_ind->post_title ); ?></h2>
@@ -82,7 +82,7 @@ mt_partial(
 									<?php endforeach; ?>
 								</ul>
 							<?php endif; ?>
-							<a class="mt-link" href="<?php echo esc_url( mt_page_url( 'products' ) ); ?>">Equipment for this sector<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
+							<a class="mt-link" href="<?php echo esc_url( mt_page_url( 'products' ) ); ?>">تجهیزات این بخش<?php echo mt_icon( 'arrow-right' ); // phpcs:ignore ?></a>
 						</div>
 					</article>
 					<?php
@@ -94,7 +94,7 @@ mt_partial(
 	</div>
 </section>
 
-<?php mt_partial( 'cta', array( 'args' => array( 'title' => 'Tell us what the plant actually has to do.', 'text' => 'Duty profile, constraints and site conditions are enough to start a technical discussion.', 'label' => 'Talk to an engineer' ) ) ); ?>
+<?php mt_partial( 'cta', array( 'args' => array( 'title' => 'بگویید کارخانه واقعاً چه کاری باید انجام دهد.', 'text' => 'پروفیل کارکرد، محدودیت‌ها و شرایط سایت برای شروع یک گفتگوی فنی کافی است.', 'label' => 'گفتگو با یک مهندس' ) ) ); ?>
 
 <?php
 $mt_body = ob_get_clean();
