@@ -141,6 +141,14 @@ final class Montfort_Site {
 			}
 		}
 
+		// The site templates are self-contained; Elementor's front-end scripts
+		// are not used here and would run without their config object.
+		foreach ( (array) wp_scripts()->queue as $handle ) {
+			if ( 0 === strpos( $handle, 'elementor' ) ) {
+				wp_dequeue_script( $handle );
+			}
+		}
+
 		wp_enqueue_style(
 			'mt-fonts',
 			'https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap',
